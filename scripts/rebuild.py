@@ -9,6 +9,7 @@ from pathlib import Path
 
 import plot_figure3
 import plot_figure4
+from matplotlib import rc_context
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -139,8 +140,10 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     write_rows(output / "table_s37.csv", list(table37[0]), table37)
     write_rows(output / "table_s41.csv", list(table41[0]), table41)
-    plot_figure3.draw(figure3, output)
-    plot_figure4.draw(gains, profiles, selected, output, DATA)
+    with rc_context():
+        plot_figure3.draw(figure3, output)
+    with rc_context():
+        plot_figure4.draw(gains, profiles, selected, output, DATA)
     print(f"Rebuilt Figures 3 and 4 and Tables S37 and S41 in {output}")
 
 
