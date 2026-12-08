@@ -1,6 +1,6 @@
 # WF-FDP selected results
 
-Selected reproducibility materials for *Personalized functional prediction with private heterogeneity estimation and spectral precision allocation* by Mingyu Huang and Xiao Han. Figure and table numbers follow the JSCS revision V19.10.13. Reconstruction starts from the saved score and figure-data CSVs supplied here. It covers aggregation, reference selection, and rendering. All commands work offline after installation.
+Selected reproducibility materials for *Personalized functional prediction with private heterogeneity estimation and spectral precision allocation* by Mingyu Huang and Xiao Han. Figure and table numbers follow the anonymous JSCS submission manuscript. Reconstruction starts from the saved score and figure-data CSVs supplied here. It covers aggregation, reference selection, and rendering. All commands work offline after installation.
 
 ## Rebuild
 
