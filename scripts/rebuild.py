@@ -7,8 +7,8 @@ from hashlib import sha256
 from math import fsum, isclose, isfinite
 from pathlib import Path
 
-import plot_figure3
-import plot_figure4
+import plot_benchmark
+import plot_site_profiles
 from matplotlib import rc_context
 
 
@@ -79,7 +79,7 @@ def aggregate_s11():
                 means[method] = fsum(draws.values()) / len(draws)
                 figures[key] = {"n_sites": sites, "mean_rmse": means[method]}
 
-            one_shot = {m: means[m] for m in plot_figure3.ONE_SHOT}
+            one_shot = {m: means[m] for m in plot_benchmark.ONE_SHOT}
             reference = min(one_shot.values())
             best = [TABLE_METHODS[m] for m, score in one_shot.items()
                     if isclose(score, reference, rel_tol=0, abs_tol=1e-12)]
@@ -101,14 +101,14 @@ def main():
     output = parser.parse_args().output.resolve()
     verify_inputs()
     figure2, table11 = aggregate_s11()
-    gains, selected = plot_figure4.read_gains(DATA)
-    profiles = plot_figure4.read_profiles(DATA, selected)
+    gains, selected = plot_site_profiles.read_gains(DATA)
+    profiles = plot_site_profiles.read_profiles(DATA, selected)
     output.mkdir(parents=True, exist_ok=True)
     write_rows(output / "table_s11.csv", list(table11[0]), table11)
     with rc_context():
-        plot_figure3.draw(figure2, output)
+        plot_benchmark.draw(figure2, output)
     with rc_context():
-        plot_figure4.draw(gains, profiles, selected, output, DATA)
+        plot_site_profiles.draw(gains, profiles, selected, output, DATA)
     print(f"Rebuilt JSCS Figures 2 and 3 and Table S11 in {output}")
 
 
