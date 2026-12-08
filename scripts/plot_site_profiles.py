@@ -231,6 +231,7 @@ def draw(data, profiles, selected, output, root):
         for spine in a.spines.values():
             spine.set_visible(False)
     cb = fig.colorbar(mesh, cax=fig.add_axes([.37,.033,.30,.011]), orientation="horizontal")
+    cb.solids.set_rasterized(False)
     cb.set_ticks([0,.25,1],labels=["0%", "25%", "100%"])
     cb.ax.tick_params(length=2, labelsize=6.5, pad=1)
     cb.outline.set_visible(False)
