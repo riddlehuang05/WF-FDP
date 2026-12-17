@@ -1,0 +1,1921 @@
+outcome,tier,method,draw,rmse
+Electricity,Overall,Concentrated,504010,0.7370004685607622
+Electricity,Strict,Concentrated,504010,0.9976477978667633
+Electricity,Overall,Concentrated,504011,0.6790001980754405
+Electricity,Strict,Concentrated,504011,0.8784155745548237
+Electricity,Overall,Concentrated,504012,0.690793483037092
+Electricity,Strict,Concentrated,504012,0.9107794901241357
+Electricity,Overall,Concentrated,504013,0.6786466738082909
+Electricity,Strict,Concentrated,504013,0.8785650124471417
+Electricity,Overall,Concentrated,504014,0.6818649355253229
+Electricity,Strict,Concentrated,504014,0.8783866259707708
+Electricity,Overall,Concentrated,504015,0.6890841454239981
+Electricity,Strict,Concentrated,504015,0.8894749797074232
+Electricity,Overall,Concentrated,504016,0.7075492810008515
+Electricity,Strict,Concentrated,504016,0.9340447237225045
+Electricity,Overall,Concentrated,504017,0.7026938354958627
+Electricity,Strict,Concentrated,504017,0.9136093962737365
+Electricity,Overall,Concentrated,504018,0.6919668272345944
+Electricity,Strict,Concentrated,504018,0.8981141170346161
+Electricity,Overall,Concentrated,504019,0.6947309502607502
+Electricity,Strict,Concentrated,504019,0.8911932217149678
+Electricity,Overall,Concentrated,504020,0.6945584632448509
+Electricity,Strict,Concentrated,504020,0.9199635301542236
+Electricity,Overall,Concentrated,504021,0.7391508286099644
+Electricity,Strict,Concentrated,504021,0.9982084201898677
+Electricity,Overall,Concentrated,504022,0.6796381251512771
+Electricity,Strict,Concentrated,504022,0.8665723986840481
+Electricity,Overall,Concentrated,504023,0.6819278110611733
+Electricity,Strict,Concentrated,504023,0.8817819215980431
+Electricity,Overall,Concentrated,504024,0.6846947511736318
+Electricity,Strict,Concentrated,504024,0.9101954316812628
+Electricity,Overall,Concentrated,504025,0.6995120550129182
+Electricity,Strict,Concentrated,504025,0.9207124546252434
+Electricity,Overall,Concentrated,504026,0.6859323753674865
+Electricity,Strict,Concentrated,504026,0.8806828124556335
+Electricity,Overall,Concentrated,504027,0.7064590953654053
+Electricity,Strict,Concentrated,504027,0.9293656158088048
+Electricity,Overall,Concentrated,504028,0.7028223376049461
+Electricity,Strict,Concentrated,504028,0.9211244468358227
+Electricity,Overall,Concentrated,504029,0.7056652030642844
+Electricity,Strict,Concentrated,504029,0.9229567484928493
+Electricity,Overall,Concentrated,504030,0.7032695394593675
+Electricity,Strict,Concentrated,504030,0.9242821193412225
+Electricity,Overall,Concentrated,504031,0.696219460366529
+Electricity,Strict,Concentrated,504031,0.9168911191804124
+Electricity,Overall,Concentrated,504032,0.6772628865630886
+Electricity,Strict,Concentrated,504032,0.8776475180758864
+Electricity,Overall,Concentrated,504033,0.7144834680525141
+Electricity,Strict,Concentrated,504033,0.9276047383275752
+Electricity,Overall,Concentrated,504034,0.6961715764148236
+Electricity,Strict,Concentrated,504034,0.9101055066128162
+Electricity,Overall,Concentrated,504035,0.6794864192725659
+Electricity,Strict,Concentrated,504035,0.8778713175789924
+Electricity,Overall,Concentrated,504036,0.7470260898841717
+Electricity,Strict,Concentrated,504036,1.014212716229577
+Electricity,Overall,Concentrated,504037,0.7008196015392999
+Electricity,Strict,Concentrated,504037,0.9077544836946458
+Electricity,Overall,Concentrated,504038,0.6800958341200819
+Electricity,Strict,Concentrated,504038,0.8744517258891275
+Electricity,Overall,Concentrated,504039,0.7020611236743853
+Electricity,Strict,Concentrated,504039,0.9202832695844241
+Traffic,Overall,Concentrated,614010,0.31377963020547095
+Traffic,Strict,Concentrated,614010,0.33973905993916603
+Traffic,Overall,Concentrated,614011,0.3078411096250545
+Traffic,Strict,Concentrated,614011,0.3313912501858637
+Traffic,Overall,Concentrated,614012,0.3105542237260815
+Traffic,Strict,Concentrated,614012,0.3373095392926353
+Traffic,Overall,Concentrated,614013,0.3100062611352418
+Traffic,Strict,Concentrated,614013,0.33406305924541674
+Traffic,Overall,Concentrated,614014,0.31338264727384935
+Traffic,Strict,Concentrated,614014,0.33714103840484694
+Traffic,Overall,Concentrated,614015,0.3033527336090003
+Traffic,Strict,Concentrated,614015,0.3313258753694801
+Traffic,Overall,Concentrated,614016,0.3079429110257963
+Traffic,Strict,Concentrated,614016,0.32859911679959125
+Traffic,Overall,Concentrated,614017,0.3062523451680333
+Traffic,Strict,Concentrated,614017,0.3314351784492653
+Traffic,Overall,Concentrated,614018,0.31224722906329155
+Traffic,Strict,Concentrated,614018,0.3394493832356666
+Traffic,Overall,Concentrated,614019,0.3077409556298149
+Traffic,Strict,Concentrated,614019,0.3372004717216171
+Traffic,Overall,Concentrated,614020,0.31221813757467226
+Traffic,Strict,Concentrated,614020,0.3435334052006373
+Traffic,Overall,Concentrated,614021,0.30941446228671066
+Traffic,Strict,Concentrated,614021,0.3387644045065481
+Traffic,Overall,Concentrated,614022,0.30476361907725524
+Traffic,Strict,Concentrated,614022,0.3305501802489669
+Traffic,Overall,Concentrated,614023,0.3084501036050628
+Traffic,Strict,Concentrated,614023,0.3349203159780346
+Traffic,Overall,Concentrated,614024,0.30746897536920986
+Traffic,Strict,Concentrated,614024,0.33471215372926744
+Traffic,Overall,Concentrated,614025,0.31355946553736325
+Traffic,Strict,Concentrated,614025,0.3391908991739144
+Traffic,Overall,Concentrated,614026,0.30465551670805074
+Traffic,Strict,Concentrated,614026,0.33796719249719614
+Traffic,Overall,Concentrated,614027,0.3038615530039703
+Traffic,Strict,Concentrated,614027,0.32691876327809705
+Traffic,Overall,Concentrated,614028,0.3181491746865053
+Traffic,Strict,Concentrated,614028,0.33969659857639734
+Traffic,Overall,Concentrated,614029,0.3087826492138573
+Traffic,Strict,Concentrated,614029,0.3314010605457216
+Traffic,Overall,Concentrated,614030,0.3052390718562899
+Traffic,Strict,Concentrated,614030,0.3325426285238039
+Traffic,Overall,Concentrated,614031,0.316624684963747
+Traffic,Strict,Concentrated,614031,0.3431724942510725
+Traffic,Overall,Concentrated,614032,0.3144762566614591
+Traffic,Strict,Concentrated,614032,0.33557775785371685
+Traffic,Overall,Concentrated,614033,0.3039922058049364
+Traffic,Strict,Concentrated,614033,0.3315602359591891
+Traffic,Overall,Concentrated,614034,0.3072244011420982
+Traffic,Strict,Concentrated,614034,0.33998539700142344
+Traffic,Overall,Concentrated,614035,0.30638463403904564
+Traffic,Strict,Concentrated,614035,0.3326662949911346
+Traffic,Overall,Concentrated,614036,0.30847540379607435
+Traffic,Strict,Concentrated,614036,0.3349354475693125
+Traffic,Overall,Concentrated,614037,0.3088339424136818
+Traffic,Strict,Concentrated,614037,0.33588036439660834
+Traffic,Overall,Concentrated,614038,0.30530681082654865
+Traffic,Strict,Concentrated,614038,0.33477192507544973
+Traffic,Overall,Concentrated,614039,0.30736861722496905
+Traffic,Strict,Concentrated,614039,0.33371077894192
+Beijing_NO2,Overall,Concentrated,714010,0.3477666356362017
+Beijing_NO2,Strict,Concentrated,714010,0.34472730593363354
+Beijing_NO2,Overall,Concentrated,714011,0.3687893582845275
+Beijing_NO2,Strict,Concentrated,714011,0.35820836021816865
+Beijing_NO2,Overall,Concentrated,714012,0.3886254449914691
+Beijing_NO2,Strict,Concentrated,714012,0.39063320797182505
+Beijing_NO2,Overall,Concentrated,714013,0.3515971190029661
+Beijing_NO2,Strict,Concentrated,714013,0.3469544750942701
+Beijing_NO2,Overall,Concentrated,714014,0.3873124378452587
+Beijing_NO2,Strict,Concentrated,714014,0.3697106705294053
+Beijing_NO2,Overall,Concentrated,714015,0.3441560650347822
+Beijing_NO2,Strict,Concentrated,714015,0.33540903831340796
+Beijing_NO2,Overall,Concentrated,714016,0.36039267105073275
+Beijing_NO2,Strict,Concentrated,714016,0.37553494016572636
+Beijing_NO2,Overall,Concentrated,714017,0.4306600012744715
+Beijing_NO2,Strict,Concentrated,714017,0.4558135824165573
+Beijing_NO2,Overall,Concentrated,714018,0.36649717860523634
+Beijing_NO2,Strict,Concentrated,714018,0.3839239242306009
+Beijing_NO2,Overall,Concentrated,714019,0.3529949803188426
+Beijing_NO2,Strict,Concentrated,714019,0.3644910636445136
+Beijing_NO2,Overall,Concentrated,714020,0.4385320784629042
+Beijing_NO2,Strict,Concentrated,714020,0.4578242932986344
+Beijing_NO2,Overall,Concentrated,714021,0.3584779423315789
+Beijing_NO2,Strict,Concentrated,714021,0.3269871305518838
+Beijing_NO2,Overall,Concentrated,714022,0.34666123326434733
+Beijing_NO2,Strict,Concentrated,714022,0.3178274023189597
+Beijing_NO2,Overall,Concentrated,714023,0.46256912078149487
+Beijing_NO2,Strict,Concentrated,714023,0.4476912226965497
+Beijing_NO2,Overall,Concentrated,714024,0.354319654622947
+Beijing_NO2,Strict,Concentrated,714024,0.3243109811475032
+Beijing_NO2,Overall,Concentrated,714025,0.36174962916456344
+Beijing_NO2,Strict,Concentrated,714025,0.31255129864066666
+Beijing_NO2,Overall,Concentrated,714026,0.30056815590835007
+Beijing_NO2,Strict,Concentrated,714026,0.34416119215199614
+Beijing_NO2,Overall,Concentrated,714027,0.40583715383497515
+Beijing_NO2,Strict,Concentrated,714027,0.36324417811688775
+Beijing_NO2,Overall,Concentrated,714028,0.3245439593533001
+Beijing_NO2,Strict,Concentrated,714028,0.3075379609233615
+Beijing_NO2,Overall,Concentrated,714029,0.35879267449232427
+Beijing_NO2,Strict,Concentrated,714029,0.3346853769986378
+Beijing_NO2,Overall,Concentrated,714030,0.3715223698832521
+Beijing_NO2,Strict,Concentrated,714030,0.353229999292469
+Beijing_NO2,Overall,Concentrated,714031,0.3814719191978757
+Beijing_NO2,Strict,Concentrated,714031,0.33658892168381244
+Beijing_NO2,Overall,Concentrated,714032,0.36330591399539475
+Beijing_NO2,Strict,Concentrated,714032,0.38873098471851447
+Beijing_NO2,Overall,Concentrated,714033,0.3853532925610779
+Beijing_NO2,Strict,Concentrated,714033,0.3455328489207963
+Beijing_NO2,Overall,Concentrated,714034,0.3723702201551194
+Beijing_NO2,Strict,Concentrated,714034,0.34041289207810776
+Beijing_NO2,Overall,Concentrated,714035,0.327619292620757
+Beijing_NO2,Strict,Concentrated,714035,0.27988825371994347
+Beijing_NO2,Overall,Concentrated,714036,0.3808299244978076
+Beijing_NO2,Strict,Concentrated,714036,0.3427869538250045
+Beijing_NO2,Overall,Concentrated,714037,0.4080708359918372
+Beijing_NO2,Strict,Concentrated,714037,0.4123094459139287
+Beijing_NO2,Overall,Concentrated,714038,0.3554531584489783
+Beijing_NO2,Strict,Concentrated,714038,0.30542066440649845
+Beijing_NO2,Overall,Concentrated,714039,0.36006887974002405
+Beijing_NO2,Strict,Concentrated,714039,0.3157639454811947
+Beijing_PM2.5,Overall,Concentrated,714110,0.2716107277410836
+Beijing_PM2.5,Strict,Concentrated,714110,0.2976231551986934
+Beijing_PM2.5,Overall,Concentrated,714111,0.2191985419965764
+Beijing_PM2.5,Strict,Concentrated,714111,0.24253695206745055
+Beijing_PM2.5,Overall,Concentrated,714112,0.24971170154230424
+Beijing_PM2.5,Strict,Concentrated,714112,0.26371113126104156
+Beijing_PM2.5,Overall,Concentrated,714113,0.17269655926072727
+Beijing_PM2.5,Strict,Concentrated,714113,0.16172546321206746
+Beijing_PM2.5,Overall,Concentrated,714114,0.23857745631472635
+Beijing_PM2.5,Strict,Concentrated,714114,0.21383815095007552
+Beijing_PM2.5,Overall,Concentrated,714115,0.16981028363919465
+Beijing_PM2.5,Strict,Concentrated,714115,0.1300855572461999
+Beijing_PM2.5,Overall,Concentrated,714116,0.23312459347362283
+Beijing_PM2.5,Strict,Concentrated,714116,0.2000302224083438
+Beijing_PM2.5,Overall,Concentrated,714117,0.2851868550218785
+Beijing_PM2.5,Strict,Concentrated,714117,0.2968538999156979
+Beijing_PM2.5,Overall,Concentrated,714118,0.2211918506246301
+Beijing_PM2.5,Strict,Concentrated,714118,0.2045086246948303
+Beijing_PM2.5,Overall,Concentrated,714119,0.20472549313791655
+Beijing_PM2.5,Strict,Concentrated,714119,0.20654567410139466
+Beijing_PM2.5,Overall,Concentrated,714120,0.2931099498342671
+Beijing_PM2.5,Strict,Concentrated,714120,0.2649094426969025
+Beijing_PM2.5,Overall,Concentrated,714121,0.21474910340479134
+Beijing_PM2.5,Strict,Concentrated,714121,0.22384899741674577
+Beijing_PM2.5,Overall,Concentrated,714122,0.2204244247972364
+Beijing_PM2.5,Strict,Concentrated,714122,0.2026857486034823
+Beijing_PM2.5,Overall,Concentrated,714123,0.2339014863930673
+Beijing_PM2.5,Strict,Concentrated,714123,0.22252454428524338
+Beijing_PM2.5,Overall,Concentrated,714124,0.2809262499881507
+Beijing_PM2.5,Strict,Concentrated,714124,0.31868696569238336
+Beijing_PM2.5,Overall,Concentrated,714125,0.2047008486192854
+Beijing_PM2.5,Strict,Concentrated,714125,0.17641835236742395
+Beijing_PM2.5,Overall,Concentrated,714126,0.24048172852728367
+Beijing_PM2.5,Strict,Concentrated,714126,0.2470864077123693
+Beijing_PM2.5,Overall,Concentrated,714127,0.20711776283016733
+Beijing_PM2.5,Strict,Concentrated,714127,0.20548913136431862
+Beijing_PM2.5,Overall,Concentrated,714128,0.29297516882646196
+Beijing_PM2.5,Strict,Concentrated,714128,0.30662655294998775
+Beijing_PM2.5,Overall,Concentrated,714129,0.25246292056099806
+Beijing_PM2.5,Strict,Concentrated,714129,0.2335268232052687
+Beijing_PM2.5,Overall,Concentrated,714130,0.27707282606060724
+Beijing_PM2.5,Strict,Concentrated,714130,0.2569472722087404
+Beijing_PM2.5,Overall,Concentrated,714131,0.2107481957781665
+Beijing_PM2.5,Strict,Concentrated,714131,0.24100951112664512
+Beijing_PM2.5,Overall,Concentrated,714132,0.2437401253561178
+Beijing_PM2.5,Strict,Concentrated,714132,0.20897616106291894
+Beijing_PM2.5,Overall,Concentrated,714133,0.24489538310985262
+Beijing_PM2.5,Strict,Concentrated,714133,0.23793971132586048
+Beijing_PM2.5,Overall,Concentrated,714134,0.2876594837544087
+Beijing_PM2.5,Strict,Concentrated,714134,0.2633010826793023
+Beijing_PM2.5,Overall,Concentrated,714135,0.1876115201149232
+Beijing_PM2.5,Strict,Concentrated,714135,0.1635789397717871
+Beijing_PM2.5,Overall,Concentrated,714136,0.2026944861435834
+Beijing_PM2.5,Strict,Concentrated,714136,0.21333794364557926
+Beijing_PM2.5,Overall,Concentrated,714137,0.24108385353535058
+Beijing_PM2.5,Strict,Concentrated,714137,0.2719343144021483
+Beijing_PM2.5,Overall,Concentrated,714138,0.24770463034809967
+Beijing_PM2.5,Strict,Concentrated,714138,0.2171006237679657
+Beijing_PM2.5,Overall,Concentrated,714139,0.25342789698395984
+Beijing_PM2.5,Strict,Concentrated,714139,0.28914218294898747
+Electricity,Overall,Arm A concentrated,504010,0.7359193713967467
+Electricity,Strict,Arm A concentrated,504010,0.9978240284029024
+Electricity,Overall,Arm A concentrated,504011,0.6750111461531191
+Electricity,Strict,Arm A concentrated,504011,0.8746972419231883
+Electricity,Overall,Arm A concentrated,504012,0.6885908553250591
+Electricity,Strict,Arm A concentrated,504012,0.90923950831327
+Electricity,Overall,Arm A concentrated,504013,0.6789927217185645
+Electricity,Strict,Arm A concentrated,504013,0.8825497837270251
+Electricity,Overall,Arm A concentrated,504014,0.6804303214447496
+Electricity,Strict,Arm A concentrated,504014,0.8761114741169778
+Electricity,Overall,Arm A concentrated,504015,0.6886113184412019
+Electricity,Strict,Arm A concentrated,504015,0.8923263244799824
+Electricity,Overall,Arm A concentrated,504016,0.706922712382975
+Electricity,Strict,Arm A concentrated,504016,0.9356863613357531
+Electricity,Overall,Arm A concentrated,504017,0.6997133055867174
+Electricity,Strict,Arm A concentrated,504017,0.9116919257194361
+Electricity,Overall,Arm A concentrated,504018,0.6900785490578495
+Electricity,Strict,Arm A concentrated,504018,0.8971286671553866
+Electricity,Overall,Arm A concentrated,504019,0.6910749954572641
+Electricity,Strict,Arm A concentrated,504019,0.8891920950559612
+Electricity,Overall,Arm A concentrated,504020,0.6921388323000406
+Electricity,Strict,Arm A concentrated,504020,0.9189849884226463
+Electricity,Overall,Arm A concentrated,504021,0.7332412839395684
+Electricity,Strict,Arm A concentrated,504021,0.9892267764033754
+Electricity,Overall,Arm A concentrated,504022,0.6742595271540938
+Electricity,Strict,Arm A concentrated,504022,0.8623390021002318
+Electricity,Overall,Arm A concentrated,504023,0.6799809283135237
+Electricity,Strict,Arm A concentrated,504023,0.8806533955678384
+Electricity,Overall,Arm A concentrated,504024,0.6837133962909728
+Electricity,Strict,Arm A concentrated,504024,0.9093131861476778
+Electricity,Overall,Arm A concentrated,504025,0.6956209429227257
+Electricity,Strict,Arm A concentrated,504025,0.9162695691040422
+Electricity,Overall,Arm A concentrated,504026,0.6840890112435732
+Electricity,Strict,Arm A concentrated,504026,0.8802848366798823
+Electricity,Overall,Arm A concentrated,504027,0.7057767716609956
+Electricity,Strict,Arm A concentrated,504027,0.9303924333265691
+Electricity,Overall,Arm A concentrated,504028,0.7002969634332175
+Electricity,Strict,Arm A concentrated,504028,0.9190483798074803
+Electricity,Overall,Arm A concentrated,504029,0.7037120754431924
+Electricity,Strict,Arm A concentrated,504029,0.9210214120439395
+Electricity,Overall,Arm A concentrated,504030,0.7012775993758023
+Electricity,Strict,Arm A concentrated,504030,0.9243299180581711
+Electricity,Overall,Arm A concentrated,504031,0.6964347168683435
+Electricity,Strict,Arm A concentrated,504031,0.919177841703047
+Electricity,Overall,Arm A concentrated,504032,0.6745875967913721
+Electricity,Strict,Arm A concentrated,504032,0.873904599909555
+Electricity,Overall,Arm A concentrated,504033,0.7139608480480217
+Electricity,Strict,Arm A concentrated,504033,0.9306979554304788
+Electricity,Overall,Arm A concentrated,504034,0.6953118324435525
+Electricity,Strict,Arm A concentrated,504034,0.9113733425854186
+Electricity,Overall,Arm A concentrated,504035,0.677366118123639
+Electricity,Strict,Arm A concentrated,504035,0.8752252047309146
+Electricity,Overall,Arm A concentrated,504036,0.743579018188514
+Electricity,Strict,Arm A concentrated,504036,1.0116781551676868
+Electricity,Overall,Arm A concentrated,504037,0.700853601290676
+Electricity,Strict,Arm A concentrated,504037,0.9098024530641077
+Electricity,Overall,Arm A concentrated,504038,0.678758327779757
+Electricity,Strict,Arm A concentrated,504038,0.8748259961898573
+Electricity,Overall,Arm A concentrated,504039,0.7004308009680899
+Electricity,Strict,Arm A concentrated,504039,0.9200696792145917
+Traffic,Overall,Arm A concentrated,614010,0.31104602718451635
+Traffic,Strict,Arm A concentrated,614010,0.33623291374348896
+Traffic,Overall,Arm A concentrated,614011,0.30636681027669754
+Traffic,Strict,Arm A concentrated,614011,0.33068774881278384
+Traffic,Overall,Arm A concentrated,614012,0.3099003956689466
+Traffic,Strict,Arm A concentrated,614012,0.33696154827395314
+Traffic,Overall,Arm A concentrated,614013,0.3091684827324454
+Traffic,Strict,Arm A concentrated,614013,0.3339840701414791
+Traffic,Overall,Arm A concentrated,614014,0.31239573987212005
+Traffic,Strict,Arm A concentrated,614014,0.3365366687854042
+Traffic,Overall,Arm A concentrated,614015,0.30143529680803466
+Traffic,Strict,Arm A concentrated,614015,0.33042074069844973
+Traffic,Overall,Arm A concentrated,614016,0.30572019513957827
+Traffic,Strict,Arm A concentrated,614016,0.32775626330423513
+Traffic,Overall,Arm A concentrated,614017,0.3049970211077002
+Traffic,Strict,Arm A concentrated,614017,0.33054261212594926
+Traffic,Overall,Arm A concentrated,614018,0.3118695557351704
+Traffic,Strict,Arm A concentrated,614018,0.33783556035412715
+Traffic,Overall,Arm A concentrated,614019,0.30666295963223744
+Traffic,Strict,Arm A concentrated,614019,0.33618631211871947
+Traffic,Overall,Arm A concentrated,614020,0.30992919833750315
+Traffic,Strict,Arm A concentrated,614020,0.34165123518728796
+Traffic,Overall,Arm A concentrated,614021,0.30799121420088893
+Traffic,Strict,Arm A concentrated,614021,0.3379294835552096
+Traffic,Overall,Arm A concentrated,614022,0.302496679968474
+Traffic,Strict,Arm A concentrated,614022,0.32801804260037304
+Traffic,Overall,Arm A concentrated,614023,0.3070409201394606
+Traffic,Strict,Arm A concentrated,614023,0.333562702602103
+Traffic,Overall,Arm A concentrated,614024,0.305977417086336
+Traffic,Strict,Arm A concentrated,614024,0.33276502104356787
+Traffic,Overall,Arm A concentrated,614025,0.30729643065154566
+Traffic,Strict,Arm A concentrated,614025,0.33121053636063275
+Traffic,Overall,Arm A concentrated,614026,0.3036627298369638
+Traffic,Strict,Arm A concentrated,614026,0.3359822975081371
+Traffic,Overall,Arm A concentrated,614027,0.30276814721614687
+Traffic,Strict,Arm A concentrated,614027,0.32630535627722723
+Traffic,Overall,Arm A concentrated,614028,0.3153837216385648
+Traffic,Strict,Arm A concentrated,614028,0.33822412908955274
+Traffic,Overall,Arm A concentrated,614029,0.3077440751688937
+Traffic,Strict,Arm A concentrated,614029,0.3301979919030796
+Traffic,Overall,Arm A concentrated,614030,0.30048479928458205
+Traffic,Strict,Arm A concentrated,614030,0.32829057716613663
+Traffic,Overall,Arm A concentrated,614031,0.3133052540037098
+Traffic,Strict,Arm A concentrated,614031,0.34007611285097705
+Traffic,Overall,Arm A concentrated,614032,0.31333396659497825
+Traffic,Strict,Arm A concentrated,614032,0.3349402861603032
+Traffic,Overall,Arm A concentrated,614033,0.3023626711708418
+Traffic,Strict,Arm A concentrated,614033,0.33045689522939736
+Traffic,Overall,Arm A concentrated,614034,0.3058834715464361
+Traffic,Strict,Arm A concentrated,614034,0.33841702174666805
+Traffic,Overall,Arm A concentrated,614035,0.3051175255619889
+Traffic,Strict,Arm A concentrated,614035,0.33129644990750245
+Traffic,Overall,Arm A concentrated,614036,0.30462104444667554
+Traffic,Strict,Arm A concentrated,614036,0.3314464206301581
+Traffic,Overall,Arm A concentrated,614037,0.3057799781937309
+Traffic,Strict,Arm A concentrated,614037,0.33429998396632987
+Traffic,Overall,Arm A concentrated,614038,0.30405431995389137
+Traffic,Strict,Arm A concentrated,614038,0.3326084024227779
+Traffic,Overall,Arm A concentrated,614039,0.3052552149262151
+Traffic,Strict,Arm A concentrated,614039,0.3304346176272618
+Beijing_NO2,Overall,Arm A concentrated,714010,0.3519990755942065
+Beijing_NO2,Strict,Arm A concentrated,714010,0.3646234286186915
+Beijing_NO2,Overall,Arm A concentrated,714011,0.26482662268513923
+Beijing_NO2,Strict,Arm A concentrated,714011,0.33711316452852297
+Beijing_NO2,Overall,Arm A concentrated,714012,0.3117094632071945
+Beijing_NO2,Strict,Arm A concentrated,714012,0.3884730481438858
+Beijing_NO2,Overall,Arm A concentrated,714013,0.3414816316137529
+Beijing_NO2,Strict,Arm A concentrated,714013,0.3832834866835834
+Beijing_NO2,Overall,Arm A concentrated,714014,0.3385410722051714
+Beijing_NO2,Strict,Arm A concentrated,714014,0.36023920850742025
+Beijing_NO2,Overall,Arm A concentrated,714015,0.2739544090363355
+Beijing_NO2,Strict,Arm A concentrated,714015,0.3089890248691104
+Beijing_NO2,Overall,Arm A concentrated,714016,0.2858421222794231
+Beijing_NO2,Strict,Arm A concentrated,714016,0.3401553963065072
+Beijing_NO2,Overall,Arm A concentrated,714017,0.38835035768183873
+Beijing_NO2,Strict,Arm A concentrated,714017,0.48591671734515635
+Beijing_NO2,Overall,Arm A concentrated,714018,0.31491344538063326
+Beijing_NO2,Strict,Arm A concentrated,714018,0.41687437395839727
+Beijing_NO2,Overall,Arm A concentrated,714019,0.25115101453518945
+Beijing_NO2,Strict,Arm A concentrated,714019,0.29596592245287595
+Beijing_NO2,Overall,Arm A concentrated,714020,0.3202379358467261
+Beijing_NO2,Strict,Arm A concentrated,714020,0.3415784034487495
+Beijing_NO2,Overall,Arm A concentrated,714021,0.25872426083041344
+Beijing_NO2,Strict,Arm A concentrated,714021,0.3017454654406106
+Beijing_NO2,Overall,Arm A concentrated,714022,0.241355820852511
+Beijing_NO2,Strict,Arm A concentrated,714022,0.3400540114580325
+Beijing_NO2,Overall,Arm A concentrated,714023,0.3308630935455814
+Beijing_NO2,Strict,Arm A concentrated,714023,0.417406099052088
+Beijing_NO2,Overall,Arm A concentrated,714024,0.3024720632305728
+Beijing_NO2,Strict,Arm A concentrated,714024,0.39951152472576795
+Beijing_NO2,Overall,Arm A concentrated,714025,0.29597185162442646
+Beijing_NO2,Strict,Arm A concentrated,714025,0.3194044620643258
+Beijing_NO2,Overall,Arm A concentrated,714026,0.29727051048397596
+Beijing_NO2,Strict,Arm A concentrated,714026,0.3401296071501558
+Beijing_NO2,Overall,Arm A concentrated,714027,0.30599839978027177
+Beijing_NO2,Strict,Arm A concentrated,714027,0.3519452009632723
+Beijing_NO2,Overall,Arm A concentrated,714028,0.26178250823771554
+Beijing_NO2,Strict,Arm A concentrated,714028,0.29017401678775423
+Beijing_NO2,Overall,Arm A concentrated,714029,0.23046667507027715
+Beijing_NO2,Strict,Arm A concentrated,714029,0.2651810757296725
+Beijing_NO2,Overall,Arm A concentrated,714030,0.26811350645114446
+Beijing_NO2,Strict,Arm A concentrated,714030,0.3374112354143703
+Beijing_NO2,Overall,Arm A concentrated,714031,0.22211491719223933
+Beijing_NO2,Strict,Arm A concentrated,714031,0.23639027322869707
+Beijing_NO2,Overall,Arm A concentrated,714032,0.2983641020159466
+Beijing_NO2,Strict,Arm A concentrated,714032,0.41284821851902853
+Beijing_NO2,Overall,Arm A concentrated,714033,0.22923577880925086
+Beijing_NO2,Strict,Arm A concentrated,714033,0.2548490270010854
+Beijing_NO2,Overall,Arm A concentrated,714034,0.23094973203515742
+Beijing_NO2,Strict,Arm A concentrated,714034,0.3052262160592676
+Beijing_NO2,Overall,Arm A concentrated,714035,0.3154062559508892
+Beijing_NO2,Strict,Arm A concentrated,714035,0.3636943293343668
+Beijing_NO2,Overall,Arm A concentrated,714036,0.29457240627727593
+Beijing_NO2,Strict,Arm A concentrated,714036,0.356551024006342
+Beijing_NO2,Overall,Arm A concentrated,714037,0.3864983904415364
+Beijing_NO2,Strict,Arm A concentrated,714037,0.390525126070268
+Beijing_NO2,Overall,Arm A concentrated,714038,0.24799933710606875
+Beijing_NO2,Strict,Arm A concentrated,714038,0.30720640886848694
+Beijing_NO2,Overall,Arm A concentrated,714039,0.24683658397046546
+Beijing_NO2,Strict,Arm A concentrated,714039,0.34009133358314814
+Beijing_PM2.5,Overall,Arm A concentrated,714110,0.22704423014872452
+Beijing_PM2.5,Strict,Arm A concentrated,714110,0.23950005160237336
+Beijing_PM2.5,Overall,Arm A concentrated,714111,0.1933496200876622
+Beijing_PM2.5,Strict,Arm A concentrated,714111,0.21251328323786164
+Beijing_PM2.5,Overall,Arm A concentrated,714112,0.1965459594199452
+Beijing_PM2.5,Strict,Arm A concentrated,714112,0.23048575117196254
+Beijing_PM2.5,Overall,Arm A concentrated,714113,0.14016983635402194
+Beijing_PM2.5,Strict,Arm A concentrated,714113,0.1623470881513168
+Beijing_PM2.5,Overall,Arm A concentrated,714114,0.16851892284474315
+Beijing_PM2.5,Strict,Arm A concentrated,714114,0.19167328001159523
+Beijing_PM2.5,Overall,Arm A concentrated,714115,0.1269384823757847
+Beijing_PM2.5,Strict,Arm A concentrated,714115,0.11347349241741216
+Beijing_PM2.5,Overall,Arm A concentrated,714116,0.19062127137755802
+Beijing_PM2.5,Strict,Arm A concentrated,714116,0.20366793611950043
+Beijing_PM2.5,Overall,Arm A concentrated,714117,0.2174286363461689
+Beijing_PM2.5,Strict,Arm A concentrated,714117,0.24254077751574882
+Beijing_PM2.5,Overall,Arm A concentrated,714118,0.15972474915590673
+Beijing_PM2.5,Strict,Arm A concentrated,714118,0.17172792370556914
+Beijing_PM2.5,Overall,Arm A concentrated,714119,0.1794081880477833
+Beijing_PM2.5,Strict,Arm A concentrated,714119,0.19088484565049693
+Beijing_PM2.5,Overall,Arm A concentrated,714120,0.2706431927004961
+Beijing_PM2.5,Strict,Arm A concentrated,714120,0.2810272287482099
+Beijing_PM2.5,Overall,Arm A concentrated,714121,0.154108634679823
+Beijing_PM2.5,Strict,Arm A concentrated,714121,0.17079950928122353
+Beijing_PM2.5,Overall,Arm A concentrated,714122,0.1934927500606977
+Beijing_PM2.5,Strict,Arm A concentrated,714122,0.21334518669873043
+Beijing_PM2.5,Overall,Arm A concentrated,714123,0.1850494867366736
+Beijing_PM2.5,Strict,Arm A concentrated,714123,0.189700760155542
+Beijing_PM2.5,Overall,Arm A concentrated,714124,0.23105842149404365
+Beijing_PM2.5,Strict,Arm A concentrated,714124,0.2618340980372448
+Beijing_PM2.5,Overall,Arm A concentrated,714125,0.17474125333017534
+Beijing_PM2.5,Strict,Arm A concentrated,714125,0.1757449107297547
+Beijing_PM2.5,Overall,Arm A concentrated,714126,0.1941176440541577
+Beijing_PM2.5,Strict,Arm A concentrated,714126,0.2208442793330513
+Beijing_PM2.5,Overall,Arm A concentrated,714127,0.18589922234878173
+Beijing_PM2.5,Strict,Arm A concentrated,714127,0.2238180356642952
+Beijing_PM2.5,Overall,Arm A concentrated,714128,0.21417673789816505
+Beijing_PM2.5,Strict,Arm A concentrated,714128,0.24765843972436705
+Beijing_PM2.5,Overall,Arm A concentrated,714129,0.21708077863665468
+Beijing_PM2.5,Strict,Arm A concentrated,714129,0.25138901163147415
+Beijing_PM2.5,Overall,Arm A concentrated,714130,0.17616216831749884
+Beijing_PM2.5,Strict,Arm A concentrated,714130,0.18351665572554912
+Beijing_PM2.5,Overall,Arm A concentrated,714131,0.20375307655178873
+Beijing_PM2.5,Strict,Arm A concentrated,714131,0.23118835580609
+Beijing_PM2.5,Overall,Arm A concentrated,714132,0.17018356801797344
+Beijing_PM2.5,Strict,Arm A concentrated,714132,0.17774468571505095
+Beijing_PM2.5,Overall,Arm A concentrated,714133,0.1853452454383733
+Beijing_PM2.5,Strict,Arm A concentrated,714133,0.19457572224887362
+Beijing_PM2.5,Overall,Arm A concentrated,714134,0.24534401994331367
+Beijing_PM2.5,Strict,Arm A concentrated,714134,0.2658464324512756
+Beijing_PM2.5,Overall,Arm A concentrated,714135,0.15319597620880634
+Beijing_PM2.5,Strict,Arm A concentrated,714135,0.1514205861542863
+Beijing_PM2.5,Overall,Arm A concentrated,714136,0.20085006677383133
+Beijing_PM2.5,Strict,Arm A concentrated,714136,0.22123183573403793
+Beijing_PM2.5,Overall,Arm A concentrated,714137,0.20137792599116985
+Beijing_PM2.5,Strict,Arm A concentrated,714137,0.24705735250506164
+Beijing_PM2.5,Overall,Arm A concentrated,714138,0.2343603766646383
+Beijing_PM2.5,Strict,Arm A concentrated,714138,0.24568995236518815
+Beijing_PM2.5,Overall,Arm A concentrated,714139,0.20504180498200583
+Beijing_PM2.5,Strict,Arm A concentrated,714139,0.25788157964228575
+Electricity,Overall,One-shot DL,504010,0.8500467352428389
+Electricity,Strict,One-shot DL,504010,1.2099785404683914
+Electricity,Overall,One-shot DL,504011,0.768837967714285
+Electricity,Strict,One-shot DL,504011,1.0634833184215378
+Electricity,Overall,One-shot DL,504012,0.794318505344727
+Electricity,Strict,One-shot DL,504012,1.11235070614744
+Electricity,Overall,One-shot DL,504013,0.789900661453227
+Electricity,Strict,One-shot DL,504013,1.1018213696254848
+Electricity,Overall,One-shot DL,504014,0.815945332757725
+Electricity,Strict,One-shot DL,504014,1.1404237902084398
+Electricity,Overall,One-shot DL,504015,0.8098458611805875
+Electricity,Strict,One-shot DL,504015,1.1214256968816227
+Electricity,Overall,One-shot DL,504016,0.8298681959048575
+Electricity,Strict,One-shot DL,504016,1.168293306955547
+Electricity,Overall,One-shot DL,504017,0.8184554571939423
+Electricity,Strict,One-shot DL,504017,1.1208877508946873
+Electricity,Overall,One-shot DL,504018,0.8091718474313829
+Electricity,Strict,One-shot DL,504018,1.1253794753254678
+Electricity,Overall,One-shot DL,504019,0.8092676773927174
+Electricity,Strict,One-shot DL,504019,1.1044986297958908
+Electricity,Overall,One-shot DL,504020,0.7984963437213626
+Electricity,Strict,One-shot DL,504020,1.1175568763390757
+Electricity,Overall,One-shot DL,504021,0.8527748044795623
+Electricity,Strict,One-shot DL,504021,1.203781030168504
+Electricity,Overall,One-shot DL,504022,0.7757386092177672
+Electricity,Strict,One-shot DL,504022,1.0494200189154788
+Electricity,Overall,One-shot DL,504023,0.8115874571836482
+Electricity,Strict,One-shot DL,504023,1.133189408577378
+Electricity,Overall,One-shot DL,504024,0.7720262608662392
+Electricity,Strict,One-shot DL,504024,1.0861319597703216
+Electricity,Overall,One-shot DL,504025,0.8365560161113523
+Electricity,Strict,One-shot DL,504025,1.1896678008616473
+Electricity,Overall,One-shot DL,504026,0.7993657969242992
+Electricity,Strict,One-shot DL,504026,1.0940206910357468
+Electricity,Overall,One-shot DL,504027,0.832324023228366
+Electricity,Strict,One-shot DL,504027,1.15958458537271
+Electricity,Overall,One-shot DL,504028,0.8206386903242919
+Electricity,Strict,One-shot DL,504028,1.1348701162601909
+Electricity,Overall,One-shot DL,504029,0.8392249766574993
+Electricity,Strict,One-shot DL,504029,1.1742221940312287
+Electricity,Overall,One-shot DL,504030,0.8058855786473157
+Electricity,Strict,One-shot DL,504030,1.1259885777196954
+Electricity,Overall,One-shot DL,504031,0.8011282479763308
+Electricity,Strict,One-shot DL,504031,1.1211303661966439
+Electricity,Overall,One-shot DL,504032,0.7747195698988654
+Electricity,Strict,One-shot DL,504032,1.0694486732455524
+Electricity,Overall,One-shot DL,504033,0.8303933003933934
+Electricity,Strict,One-shot DL,504033,1.1391612030739313
+Electricity,Overall,One-shot DL,504034,0.8069915548339277
+Electricity,Strict,One-shot DL,504034,1.1226003431790508
+Electricity,Overall,One-shot DL,504035,0.77048238590528
+Electricity,Strict,One-shot DL,504035,1.0637024195788836
+Electricity,Overall,One-shot DL,504036,0.8620050880714487
+Electricity,Strict,One-shot DL,504036,1.2366630429605738
+Electricity,Overall,One-shot DL,504037,0.8251626704486554
+Electricity,Strict,One-shot DL,504037,1.1441462797166935
+Electricity,Overall,One-shot DL,504038,0.7686337222944688
+Electricity,Strict,One-shot DL,504038,1.0359716563371848
+Electricity,Overall,One-shot DL,504039,0.7845448209673431
+Electricity,Strict,One-shot DL,504039,1.0686963251322015
+Traffic,Overall,One-shot DL,614010,0.35151608017193886
+Traffic,Strict,One-shot DL,614010,0.3557381695185942
+Traffic,Overall,One-shot DL,614011,0.35167340113072554
+Traffic,Strict,One-shot DL,614011,0.3561686652114702
+Traffic,Overall,One-shot DL,614012,0.35154846465462175
+Traffic,Strict,One-shot DL,614012,0.35573042882868344
+Traffic,Overall,One-shot DL,614013,0.3517961392129291
+Traffic,Strict,One-shot DL,614013,0.3561125266843082
+Traffic,Overall,One-shot DL,614014,0.3517626042804033
+Traffic,Strict,One-shot DL,614014,0.3559975090908433
+Traffic,Overall,One-shot DL,614015,0.3514403752724159
+Traffic,Strict,One-shot DL,614015,0.35578199583040326
+Traffic,Overall,One-shot DL,614016,0.35196108437208
+Traffic,Strict,One-shot DL,614016,0.3561719670441317
+Traffic,Overall,One-shot DL,614017,0.3520629826936756
+Traffic,Strict,One-shot DL,614017,0.35643078878421935
+Traffic,Overall,One-shot DL,614018,0.35151037500134646
+Traffic,Strict,One-shot DL,614018,0.35584088390804397
+Traffic,Overall,One-shot DL,614019,0.35177988757078
+Traffic,Strict,One-shot DL,614019,0.3560438905494766
+Traffic,Overall,One-shot DL,614020,0.35282127650852163
+Traffic,Strict,One-shot DL,614020,0.357378610244822
+Traffic,Overall,One-shot DL,614021,0.3517995030031118
+Traffic,Strict,One-shot DL,614021,0.3562255802283772
+Traffic,Overall,One-shot DL,614022,0.3515975561368126
+Traffic,Strict,One-shot DL,614022,0.35587812386494316
+Traffic,Overall,One-shot DL,614023,0.351515007004225
+Traffic,Strict,One-shot DL,614023,0.35584688701591993
+Traffic,Overall,One-shot DL,614024,0.3514829375933313
+Traffic,Strict,One-shot DL,614024,0.35573325671969325
+Traffic,Overall,One-shot DL,614025,0.35174963431278367
+Traffic,Strict,One-shot DL,614025,0.3559869180743963
+Traffic,Overall,One-shot DL,614026,0.35155576042535613
+Traffic,Strict,One-shot DL,614026,0.35574459744770504
+Traffic,Overall,One-shot DL,614027,0.35148141570754476
+Traffic,Strict,One-shot DL,614027,0.35589718925178265
+Traffic,Overall,One-shot DL,614028,0.35178903152185764
+Traffic,Strict,One-shot DL,614028,0.35598146879243153
+Traffic,Overall,One-shot DL,614029,0.352177293375617
+Traffic,Strict,One-shot DL,614029,0.3564402688928452
+Traffic,Overall,One-shot DL,614030,0.35211764403276774
+Traffic,Strict,One-shot DL,614030,0.35627033388106866
+Traffic,Overall,One-shot DL,614031,0.3514019120498117
+Traffic,Strict,One-shot DL,614031,0.3557197760014658
+Traffic,Overall,One-shot DL,614032,0.35243924813047883
+Traffic,Strict,One-shot DL,614032,0.3569936021597275
+Traffic,Overall,One-shot DL,614033,0.3522826528944515
+Traffic,Strict,One-shot DL,614033,0.35634878871335895
+Traffic,Overall,One-shot DL,614034,0.351764059940513
+Traffic,Strict,One-shot DL,614034,0.35610589604448856
+Traffic,Overall,One-shot DL,614035,0.3526188506230857
+Traffic,Strict,One-shot DL,614035,0.3568359530946234
+Traffic,Overall,One-shot DL,614036,0.3515028427846077
+Traffic,Strict,One-shot DL,614036,0.35567083141533334
+Traffic,Overall,One-shot DL,614037,0.3515925594068389
+Traffic,Strict,One-shot DL,614037,0.3558322335169149
+Traffic,Overall,One-shot DL,614038,0.351436637728411
+Traffic,Strict,One-shot DL,614038,0.3558089158231853
+Traffic,Overall,One-shot DL,614039,0.3516048914635001
+Traffic,Strict,One-shot DL,614039,0.3559437179890698
+Beijing_NO2,Overall,One-shot DL,714010,0.35436061574593586
+Beijing_NO2,Strict,One-shot DL,714010,0.3662691267757559
+Beijing_NO2,Overall,One-shot DL,714011,0.34525437220924343
+Beijing_NO2,Strict,One-shot DL,714011,0.34854905004019693
+Beijing_NO2,Overall,One-shot DL,714012,0.3783589027219533
+Beijing_NO2,Strict,One-shot DL,714012,0.3878482886141966
+Beijing_NO2,Overall,One-shot DL,714013,0.3499463666752731
+Beijing_NO2,Strict,One-shot DL,714013,0.3541382307881994
+Beijing_NO2,Overall,One-shot DL,714014,0.3259923031019922
+Beijing_NO2,Strict,One-shot DL,714014,0.3552090490822944
+Beijing_NO2,Overall,One-shot DL,714015,0.3378617205568741
+Beijing_NO2,Strict,One-shot DL,714015,0.34404149763331704
+Beijing_NO2,Overall,One-shot DL,714016,0.3450796374099548
+Beijing_NO2,Strict,One-shot DL,714016,0.37542093940884735
+Beijing_NO2,Overall,One-shot DL,714017,0.3721218915261243
+Beijing_NO2,Strict,One-shot DL,714017,0.40105447733819066
+Beijing_NO2,Overall,One-shot DL,714018,0.34299266665487366
+Beijing_NO2,Strict,One-shot DL,714018,0.3502707501953342
+Beijing_NO2,Overall,One-shot DL,714019,0.3602548817031824
+Beijing_NO2,Strict,One-shot DL,714019,0.3645208431220099
+Beijing_NO2,Overall,One-shot DL,714020,0.3385428098564782
+Beijing_NO2,Strict,One-shot DL,714020,0.3612384747543854
+Beijing_NO2,Overall,One-shot DL,714021,0.34879661841371784
+Beijing_NO2,Strict,One-shot DL,714021,0.3463497042747337
+Beijing_NO2,Overall,One-shot DL,714022,0.3403492873535093
+Beijing_NO2,Strict,One-shot DL,714022,0.3440749094282886
+Beijing_NO2,Overall,One-shot DL,714023,0.3876679936580448
+Beijing_NO2,Strict,One-shot DL,714023,0.4241830811892014
+Beijing_NO2,Overall,One-shot DL,714024,0.3656839867166958
+Beijing_NO2,Strict,One-shot DL,714024,0.36803455974349913
+Beijing_NO2,Overall,One-shot DL,714025,0.3462258220967024
+Beijing_NO2,Strict,One-shot DL,714025,0.34771669681462275
+Beijing_NO2,Overall,One-shot DL,714026,0.30703001688214393
+Beijing_NO2,Strict,One-shot DL,714026,0.3448286919199574
+Beijing_NO2,Overall,One-shot DL,714027,0.3277279178588358
+Beijing_NO2,Strict,One-shot DL,714027,0.3631859976994839
+Beijing_NO2,Overall,One-shot DL,714028,0.3614851345993562
+Beijing_NO2,Strict,One-shot DL,714028,0.35776713532207954
+Beijing_NO2,Overall,One-shot DL,714029,0.35810904567597796
+Beijing_NO2,Strict,One-shot DL,714029,0.35208093095580123
+Beijing_NO2,Overall,One-shot DL,714030,0.2782210843093125
+Beijing_NO2,Strict,One-shot DL,714030,0.34835499700068445
+Beijing_NO2,Overall,One-shot DL,714031,0.2851434107047587
+Beijing_NO2,Strict,One-shot DL,714031,0.30978905978876214
+Beijing_NO2,Overall,One-shot DL,714032,0.3393612399850946
+Beijing_NO2,Strict,One-shot DL,714032,0.39067006318782405
+Beijing_NO2,Overall,One-shot DL,714033,0.3212655455345887
+Beijing_NO2,Strict,One-shot DL,714033,0.33787488738250526
+Beijing_NO2,Overall,One-shot DL,714034,0.35372111621010693
+Beijing_NO2,Strict,One-shot DL,714034,0.3593900000448056
+Beijing_NO2,Overall,One-shot DL,714035,0.34343032386422445
+Beijing_NO2,Strict,One-shot DL,714035,0.3420677950962331
+Beijing_NO2,Overall,One-shot DL,714036,0.36089449914127536
+Beijing_NO2,Strict,One-shot DL,714036,0.36651418527469054
+Beijing_NO2,Overall,One-shot DL,714037,0.3825819175490023
+Beijing_NO2,Strict,One-shot DL,714037,0.3853668459462451
+Beijing_NO2,Overall,One-shot DL,714038,0.3329327542783917
+Beijing_NO2,Strict,One-shot DL,714038,0.3356087125191938
+Beijing_NO2,Overall,One-shot DL,714039,0.3359282531697555
+Beijing_NO2,Strict,One-shot DL,714039,0.33954623705639964
+Beijing_PM2.5,Overall,One-shot DL,714110,0.22910859509491083
+Beijing_PM2.5,Strict,One-shot DL,714110,0.23438762259903922
+Beijing_PM2.5,Overall,One-shot DL,714111,0.17588858824711984
+Beijing_PM2.5,Strict,One-shot DL,714111,0.18223984720965009
+Beijing_PM2.5,Overall,One-shot DL,714112,0.2104069887957817
+Beijing_PM2.5,Strict,One-shot DL,714112,0.21688402836241485
+Beijing_PM2.5,Overall,One-shot DL,714113,0.1546550435307753
+Beijing_PM2.5,Strict,One-shot DL,714113,0.15601869937731114
+Beijing_PM2.5,Overall,One-shot DL,714114,0.17023599657347893
+Beijing_PM2.5,Strict,One-shot DL,714114,0.1725655429247733
+Beijing_PM2.5,Overall,One-shot DL,714115,0.13698617593863036
+Beijing_PM2.5,Strict,One-shot DL,714115,0.13822082010464604
+Beijing_PM2.5,Overall,One-shot DL,714116,0.19027227790077858
+Beijing_PM2.5,Strict,One-shot DL,714116,0.19203965889489605
+Beijing_PM2.5,Overall,One-shot DL,714117,0.23709220072178908
+Beijing_PM2.5,Strict,One-shot DL,714117,0.24541807305624372
+Beijing_PM2.5,Overall,One-shot DL,714118,0.16449919660510665
+Beijing_PM2.5,Strict,One-shot DL,714118,0.1640748011121762
+Beijing_PM2.5,Overall,One-shot DL,714119,0.17699587178276066
+Beijing_PM2.5,Strict,One-shot DL,714119,0.18254333013127566
+Beijing_PM2.5,Overall,One-shot DL,714120,0.2624641012333533
+Beijing_PM2.5,Strict,One-shot DL,714120,0.26682015678414184
+Beijing_PM2.5,Overall,One-shot DL,714121,0.17420550812591842
+Beijing_PM2.5,Strict,One-shot DL,714121,0.18390090929923347
+Beijing_PM2.5,Overall,One-shot DL,714122,0.17482941723114345
+Beijing_PM2.5,Strict,One-shot DL,714122,0.17260012310063222
+Beijing_PM2.5,Overall,One-shot DL,714123,0.18154558034468857
+Beijing_PM2.5,Strict,One-shot DL,714123,0.18451727524245348
+Beijing_PM2.5,Overall,One-shot DL,714124,0.2166521196555956
+Beijing_PM2.5,Strict,One-shot DL,714124,0.22464132389000252
+Beijing_PM2.5,Overall,One-shot DL,714125,0.17481804311249707
+Beijing_PM2.5,Strict,One-shot DL,714125,0.16926021193651228
+Beijing_PM2.5,Overall,One-shot DL,714126,0.1933171939994227
+Beijing_PM2.5,Strict,One-shot DL,714126,0.19796106096507482
+Beijing_PM2.5,Overall,One-shot DL,714127,0.15061440929791575
+Beijing_PM2.5,Strict,One-shot DL,714127,0.1594897146614536
+Beijing_PM2.5,Overall,One-shot DL,714128,0.2054817316498076
+Beijing_PM2.5,Strict,One-shot DL,714128,0.20630710666280003
+Beijing_PM2.5,Overall,One-shot DL,714129,0.20905193612766887
+Beijing_PM2.5,Strict,One-shot DL,714129,0.21436949559705967
+Beijing_PM2.5,Overall,One-shot DL,714130,0.17136319366262434
+Beijing_PM2.5,Strict,One-shot DL,714130,0.17763050450324339
+Beijing_PM2.5,Overall,One-shot DL,714131,0.18354428395893876
+Beijing_PM2.5,Strict,One-shot DL,714131,0.18221043678223434
+Beijing_PM2.5,Overall,One-shot DL,714132,0.16502889241657925
+Beijing_PM2.5,Strict,One-shot DL,714132,0.16220188690210266
+Beijing_PM2.5,Overall,One-shot DL,714133,0.1997639222326404
+Beijing_PM2.5,Strict,One-shot DL,714133,0.1979589049262385
+Beijing_PM2.5,Overall,One-shot DL,714134,0.24997142030059413
+Beijing_PM2.5,Strict,One-shot DL,714134,0.25769876136419057
+Beijing_PM2.5,Overall,One-shot DL,714135,0.16055094584769508
+Beijing_PM2.5,Strict,One-shot DL,714135,0.1594081837182272
+Beijing_PM2.5,Overall,One-shot DL,714136,0.18637179976931398
+Beijing_PM2.5,Strict,One-shot DL,714136,0.19061602947258718
+Beijing_PM2.5,Overall,One-shot DL,714137,0.17873079615991042
+Beijing_PM2.5,Strict,One-shot DL,714137,0.18063036329840995
+Beijing_PM2.5,Overall,One-shot DL,714138,0.23974366478843012
+Beijing_PM2.5,Strict,One-shot DL,714138,0.24243246908781438
+Beijing_PM2.5,Overall,One-shot DL,714139,0.19929572495042672
+Beijing_PM2.5,Strict,One-shot DL,714139,0.19179420609218936
+Electricity,Overall,One-shot REML,504010,0.8508158126142217
+Electricity,Strict,One-shot REML,504010,1.2113012660884743
+Electricity,Overall,One-shot REML,504011,0.7688278433837781
+Electricity,Strict,One-shot REML,504011,1.063457640240226
+Electricity,Overall,One-shot REML,504012,0.7944031257694183
+Electricity,Strict,One-shot REML,504012,1.112496167153086
+Electricity,Overall,One-shot REML,504013,0.7899269801802427
+Electricity,Strict,One-shot REML,504013,1.1018791750895478
+Electricity,Overall,One-shot REML,504014,0.8164377092068124
+Electricity,Strict,One-shot REML,504014,1.141355094206469
+Electricity,Overall,One-shot REML,504015,0.8101060187473039
+Electricity,Strict,One-shot REML,504015,1.1220052221602526
+Electricity,Overall,One-shot REML,504016,0.8300213196039048
+Electricity,Strict,One-shot REML,504016,1.1685973183002047
+Electricity,Overall,One-shot REML,504017,0.8184755100038148
+Electricity,Strict,One-shot REML,504017,1.1209029212754837
+Electricity,Overall,One-shot REML,504018,0.8092922107775323
+Electricity,Strict,One-shot REML,504018,1.125502653193088
+Electricity,Overall,One-shot REML,504019,0.8094025727627338
+Electricity,Strict,One-shot REML,504019,1.1045762928589298
+Electricity,Overall,One-shot REML,504020,0.7988016714481967
+Electricity,Strict,One-shot REML,504020,1.1180937816497538
+Electricity,Overall,One-shot REML,504021,0.8530375840091572
+Electricity,Strict,One-shot REML,504021,1.2042653580038105
+Electricity,Overall,One-shot REML,504022,0.7756881861797479
+Electricity,Strict,One-shot REML,504022,1.0491876419924773
+Electricity,Overall,One-shot REML,504023,0.8116275139950492
+Electricity,Strict,One-shot REML,504023,1.1335464394704513
+Electricity,Overall,One-shot REML,504024,0.7722140447116851
+Electricity,Strict,One-shot REML,504024,1.0864001327604658
+Electricity,Overall,One-shot REML,504025,0.8365358475321006
+Electricity,Strict,One-shot REML,504025,1.1897840062422018
+Electricity,Overall,One-shot REML,504026,0.7993081689123925
+Electricity,Strict,One-shot REML,504026,1.0938748668618714
+Electricity,Overall,One-shot REML,504027,0.832292142408137
+Electricity,Strict,One-shot REML,504027,1.159590143280957
+Electricity,Overall,One-shot REML,504028,0.8207297724939454
+Electricity,Strict,One-shot REML,504028,1.135089663779759
+Electricity,Overall,One-shot REML,504029,0.8391177823048657
+Electricity,Strict,One-shot REML,504029,1.1741542587063696
+Electricity,Overall,One-shot REML,504030,0.8059213688430719
+Electricity,Strict,One-shot REML,504030,1.1260375199212855
+Electricity,Overall,One-shot REML,504031,0.8011871916524982
+Electricity,Strict,One-shot REML,504031,1.121242523017593
+Electricity,Overall,One-shot REML,504032,0.7749384274903527
+Electricity,Strict,One-shot REML,504032,1.0699194448722833
+Electricity,Overall,One-shot REML,504033,0.8304710957837962
+Electricity,Strict,One-shot REML,504033,1.1392424825429002
+Electricity,Overall,One-shot REML,504034,0.8070381488328449
+Electricity,Strict,One-shot REML,504034,1.1226449229937596
+Electricity,Overall,One-shot REML,504035,0.770476525678409
+Electricity,Strict,One-shot REML,504035,1.0635880394548993
+Electricity,Overall,One-shot REML,504036,0.8623177566187022
+Electricity,Strict,One-shot REML,504036,1.2372325554314834
+Electricity,Overall,One-shot REML,504037,0.8251726526101709
+Electricity,Strict,One-shot REML,504037,1.144153308339788
+Electricity,Overall,One-shot REML,504038,0.7695270612567741
+Electricity,Strict,One-shot REML,504038,1.0371931378106551
+Electricity,Overall,One-shot REML,504039,0.7855071058806559
+Electricity,Strict,One-shot REML,504039,1.0701912294477087
+Traffic,Overall,One-shot REML,614010,0.3515160745380614
+Traffic,Strict,One-shot REML,614010,0.35573816877543263
+Traffic,Overall,One-shot REML,614011,0.35167339357482374
+Traffic,Strict,One-shot REML,614011,0.3561686634772218
+Traffic,Overall,One-shot REML,614012,0.35154845660991507
+Traffic,Strict,One-shot REML,614012,0.3557304273559109
+Traffic,Overall,One-shot REML,614013,0.35179613177019564
+Traffic,Strict,One-shot REML,614013,0.3561125250110329
+Traffic,Overall,One-shot REML,614014,0.3517625983428249
+Traffic,Strict,One-shot REML,614014,0.3559975078352328
+Traffic,Overall,One-shot REML,614015,0.3514403673430681
+Traffic,Strict,One-shot REML,614015,0.3557819943758838
+Traffic,Overall,One-shot REML,614016,0.351961078538733
+Traffic,Strict,One-shot REML,614016,0.356171965805638
+Traffic,Overall,One-shot REML,614017,0.35206297482689536
+Traffic,Strict,One-shot REML,614017,0.35643078693729036
+Traffic,Overall,One-shot REML,614018,0.35151036713658834
+Traffic,Strict,One-shot REML,614018,0.3558408826170852
+Traffic,Overall,One-shot REML,614019,0.35177988019286105
+Traffic,Strict,One-shot REML,614019,0.35604388921809527
+Traffic,Overall,One-shot REML,614020,0.3528212710614771
+Traffic,Strict,One-shot REML,614020,0.3573786094294113
+Traffic,Overall,One-shot REML,614021,0.35179949549173356
+Traffic,Strict,One-shot REML,614021,0.35622557884077405
+Traffic,Overall,One-shot REML,614022,0.35159754809440846
+Traffic,Strict,One-shot REML,614022,0.355878121868209
+Traffic,Overall,One-shot REML,614023,0.35151500030490984
+Traffic,Strict,One-shot REML,614023,0.3558468861766004
+Traffic,Overall,One-shot REML,614024,0.35148292946457965
+Traffic,Strict,One-shot REML,614024,0.3557332550035942
+Traffic,Overall,One-shot REML,614025,0.3517496283040391
+Traffic,Strict,One-shot REML,614025,0.35598691703310903
+Traffic,Overall,One-shot REML,614026,0.3515557543877522
+Traffic,Strict,One-shot REML,614026,0.3557445966039761
+Traffic,Overall,One-shot REML,614027,0.3514814078351679
+Traffic,Strict,One-shot REML,614027,0.355897187612011
+Traffic,Overall,One-shot REML,614028,0.35178902428652487
+Traffic,Strict,One-shot REML,614028,0.3559814678088415
+Traffic,Overall,One-shot REML,614029,0.35217728741153675
+Traffic,Strict,One-shot REML,614029,0.35644026771606135
+Traffic,Overall,One-shot REML,614030,0.3521176359094026
+Traffic,Strict,One-shot REML,614030,0.3562703319685252
+Traffic,Overall,One-shot REML,614031,0.35140190599306936
+Traffic,Strict,One-shot REML,614031,0.35571977499701957
+Traffic,Overall,One-shot REML,614032,0.35243924035306695
+Traffic,Strict,One-shot REML,614032,0.3569936004615704
+Traffic,Overall,One-shot REML,614033,0.35228264489704963
+Traffic,Strict,One-shot REML,614033,0.35634878716916435
+Traffic,Overall,One-shot REML,614034,0.35176405237588987
+Traffic,Strict,One-shot REML,614034,0.35610589490614797
+Traffic,Overall,One-shot REML,614035,0.35261884221978745
+Traffic,Strict,One-shot REML,614035,0.3568359513444671
+Traffic,Overall,One-shot REML,614036,0.35150283673942095
+Traffic,Strict,One-shot REML,614036,0.3556708303248943
+Traffic,Overall,One-shot REML,614037,0.35159255150352553
+Traffic,Strict,One-shot REML,614037,0.3558322319071124
+Traffic,Overall,One-shot REML,614038,0.3514366302616968
+Traffic,Strict,One-shot REML,614038,0.35580891452324137
+Traffic,Overall,One-shot REML,614039,0.3516048837548776
+Traffic,Strict,One-shot REML,614039,0.35594371625211746
+Beijing_NO2,Overall,One-shot REML,714010,0.3383753586776586
+Beijing_NO2,Strict,One-shot REML,714010,0.35809842958730476
+Beijing_NO2,Overall,One-shot REML,714011,0.3332522259575826
+Beijing_NO2,Strict,One-shot REML,714011,0.3463608668900282
+Beijing_NO2,Overall,One-shot REML,714012,0.3777617782798643
+Beijing_NO2,Strict,One-shot REML,714012,0.38755123814941256
+Beijing_NO2,Overall,One-shot REML,714013,0.3499784009034736
+Beijing_NO2,Strict,One-shot REML,714013,0.35407523810849845
+Beijing_NO2,Overall,One-shot REML,714014,0.3121276417698059
+Beijing_NO2,Strict,One-shot REML,714014,0.35352435158994483
+Beijing_NO2,Overall,One-shot REML,714015,0.3211140723329581
+Beijing_NO2,Strict,One-shot REML,714015,0.337655891888629
+Beijing_NO2,Overall,One-shot REML,714016,0.3733141500184202
+Beijing_NO2,Strict,One-shot REML,714016,0.3850150148987869
+Beijing_NO2,Overall,One-shot REML,714017,0.3634505750914709
+Beijing_NO2,Strict,One-shot REML,714017,0.36946973264453425
+Beijing_NO2,Overall,One-shot REML,714018,0.34283945268096666
+Beijing_NO2,Strict,One-shot REML,714018,0.35004864050494483
+Beijing_NO2,Overall,One-shot REML,714019,0.3602621329868586
+Beijing_NO2,Strict,One-shot REML,714019,0.3645395155816439
+Beijing_NO2,Overall,One-shot REML,714020,0.3644597117306567
+Beijing_NO2,Strict,One-shot REML,714020,0.38325620967001134
+Beijing_NO2,Overall,One-shot REML,714021,0.3487977884680069
+Beijing_NO2,Strict,One-shot REML,714021,0.3463444904093827
+Beijing_NO2,Overall,One-shot REML,714022,0.3403468757306927
+Beijing_NO2,Strict,One-shot REML,714022,0.34407351532071234
+Beijing_NO2,Overall,One-shot REML,714023,0.3891993358456726
+Beijing_NO2,Strict,One-shot REML,714023,0.42433142473314744
+Beijing_NO2,Overall,One-shot REML,714024,0.36568147115101085
+Beijing_NO2,Strict,One-shot REML,714024,0.3680325070665365
+Beijing_NO2,Overall,One-shot REML,714025,0.3462258116067103
+Beijing_NO2,Strict,One-shot REML,714025,0.34771669195800026
+Beijing_NO2,Overall,One-shot REML,714026,0.31101612219851404
+Beijing_NO2,Strict,One-shot REML,714026,0.34647466989445586
+Beijing_NO2,Overall,One-shot REML,714027,0.3084037204317945
+Beijing_NO2,Strict,One-shot REML,714027,0.3546048400477942
+Beijing_NO2,Overall,One-shot REML,714028,0.36145427882055525
+Beijing_NO2,Strict,One-shot REML,714028,0.35775969344928454
+Beijing_NO2,Overall,One-shot REML,714029,0.35810981383822027
+Beijing_NO2,Strict,One-shot REML,714029,0.3520846560714739
+Beijing_NO2,Overall,One-shot REML,714030,0.29900510552290654
+Beijing_NO2,Strict,One-shot REML,714030,0.34611320731735473
+Beijing_NO2,Overall,One-shot REML,714031,0.2830482625753333
+Beijing_NO2,Strict,One-shot REML,714031,0.30833759168675945
+Beijing_NO2,Overall,One-shot REML,714032,0.3292712247782047
+Beijing_NO2,Strict,One-shot REML,714032,0.3963513100872978
+Beijing_NO2,Overall,One-shot REML,714033,0.37409907818671456
+Beijing_NO2,Strict,One-shot REML,714033,0.37002239903888184
+Beijing_NO2,Overall,One-shot REML,714034,0.32096066475340446
+Beijing_NO2,Strict,One-shot REML,714034,0.35530257637283674
+Beijing_NO2,Overall,One-shot REML,714035,0.34342845459750754
+Beijing_NO2,Strict,One-shot REML,714035,0.34207408830545055
+Beijing_NO2,Overall,One-shot REML,714036,0.3608944915972172
+Beijing_NO2,Strict,One-shot REML,714036,0.3665141844244746
+Beijing_NO2,Overall,One-shot REML,714037,0.38025457929465506
+Beijing_NO2,Strict,One-shot REML,714037,0.3796745254703896
+Beijing_NO2,Overall,One-shot REML,714038,0.3202568767237995
+Beijing_NO2,Strict,One-shot REML,714038,0.3330848552078818
+Beijing_NO2,Overall,One-shot REML,714039,0.3144160975052587
+Beijing_NO2,Strict,One-shot REML,714039,0.3431982731228452
+Beijing_PM2.5,Overall,One-shot REML,714110,0.2283288714611372
+Beijing_PM2.5,Strict,One-shot REML,714110,0.23326365255981016
+Beijing_PM2.5,Overall,One-shot REML,714111,0.17588107566837882
+Beijing_PM2.5,Strict,One-shot REML,714111,0.18223922772049353
+Beijing_PM2.5,Overall,One-shot REML,714112,0.21040699072179514
+Beijing_PM2.5,Strict,One-shot REML,714112,0.2168840362078763
+Beijing_PM2.5,Overall,One-shot REML,714113,0.15454190828789624
+Beijing_PM2.5,Strict,One-shot REML,714113,0.15602704585897445
+Beijing_PM2.5,Overall,One-shot REML,714114,0.17023599942111664
+Beijing_PM2.5,Strict,One-shot REML,714114,0.1725655497148751
+Beijing_PM2.5,Overall,One-shot REML,714115,0.13691904303663133
+Beijing_PM2.5,Strict,One-shot REML,714115,0.13822411673551863
+Beijing_PM2.5,Overall,One-shot REML,714116,0.19021043444127675
+Beijing_PM2.5,Strict,One-shot REML,714116,0.1920388972505967
+Beijing_PM2.5,Overall,One-shot REML,714117,0.23446293382233416
+Beijing_PM2.5,Strict,One-shot REML,714117,0.2381138157131279
+Beijing_PM2.5,Overall,One-shot REML,714118,0.16439140078319361
+Beijing_PM2.5,Strict,One-shot REML,714118,0.16412643076440747
+Beijing_PM2.5,Overall,One-shot REML,714119,0.17699586902435935
+Beijing_PM2.5,Strict,One-shot REML,714119,0.18254332790469927
+Beijing_PM2.5,Overall,One-shot REML,714120,0.2624641019841387
+Beijing_PM2.5,Strict,One-shot REML,714120,0.26682016184940904
+Beijing_PM2.5,Overall,One-shot REML,714121,0.16579314507293672
+Beijing_PM2.5,Strict,One-shot REML,714121,0.16746903549746694
+Beijing_PM2.5,Overall,One-shot REML,714122,0.1680372596415786
+Beijing_PM2.5,Strict,One-shot REML,714122,0.16818154094035867
+Beijing_PM2.5,Overall,One-shot REML,714123,0.18106657286060146
+Beijing_PM2.5,Strict,One-shot REML,714123,0.18396717660864928
+Beijing_PM2.5,Overall,One-shot REML,714124,0.21665285944499593
+Beijing_PM2.5,Strict,One-shot REML,714124,0.2246351747059947
+Beijing_PM2.5,Overall,One-shot REML,714125,0.17478725167412246
+Beijing_PM2.5,Strict,One-shot REML,714125,0.16924270456498353
+Beijing_PM2.5,Overall,One-shot REML,714126,0.19333008104399932
+Beijing_PM2.5,Strict,One-shot REML,714126,0.19802461920566353
+Beijing_PM2.5,Overall,One-shot REML,714127,0.14803232750145542
+Beijing_PM2.5,Strict,One-shot REML,714127,0.15076186630389038
+Beijing_PM2.5,Overall,One-shot REML,714128,0.20497650853538701
+Beijing_PM2.5,Strict,One-shot REML,714128,0.2077462848594093
+Beijing_PM2.5,Overall,One-shot REML,714129,0.20904499820227562
+Beijing_PM2.5,Strict,One-shot REML,714129,0.21437458122044803
+Beijing_PM2.5,Overall,One-shot REML,714130,0.17136428615751695
+Beijing_PM2.5,Strict,One-shot REML,714130,0.17763127636121226
+Beijing_PM2.5,Overall,One-shot REML,714131,0.18354849785971672
+Beijing_PM2.5,Strict,One-shot REML,714131,0.18222275265147667
+Beijing_PM2.5,Overall,One-shot REML,714132,0.16314175872766884
+Beijing_PM2.5,Strict,One-shot REML,714132,0.16019487953840578
+Beijing_PM2.5,Overall,One-shot REML,714133,0.19831706326587156
+Beijing_PM2.5,Strict,One-shot REML,714133,0.19754966417222092
+Beijing_PM2.5,Overall,One-shot REML,714134,0.24972452368039708
+Beijing_PM2.5,Strict,One-shot REML,714134,0.25775463934285336
+Beijing_PM2.5,Overall,One-shot REML,714135,0.16055094393539396
+Beijing_PM2.5,Strict,One-shot REML,714135,0.15940818462387493
+Beijing_PM2.5,Overall,One-shot REML,714136,0.18637179833651243
+Beijing_PM2.5,Strict,One-shot REML,714136,0.19061602786420218
+Beijing_PM2.5,Overall,One-shot REML,714137,0.17873079483320434
+Beijing_PM2.5,Strict,One-shot REML,714137,0.18063036479548242
+Beijing_PM2.5,Overall,One-shot REML,714138,0.23884458128912353
+Beijing_PM2.5,Strict,One-shot REML,714138,0.2413685138266388
+Beijing_PM2.5,Overall,One-shot REML,714139,0.1989685870958485
+Beijing_PM2.5,Strict,One-shot REML,714139,0.19164747638647125
+Electricity,Overall,Decoupled-EB,504010,0.8500467352428118
+Electricity,Strict,Decoupled-EB,504010,1.2099785404683636
+Electricity,Overall,Decoupled-EB,504011,0.7688379677142925
+Electricity,Strict,Decoupled-EB,504011,1.0634833184215557
+Electricity,Overall,Decoupled-EB,504012,0.794318505344746
+Electricity,Strict,Decoupled-EB,504012,1.1123507061474545
+Electricity,Overall,Decoupled-EB,504013,0.7899006614532429
+Electricity,Strict,Decoupled-EB,504013,1.1018213696255008
+Electricity,Overall,Decoupled-EB,504014,0.815945332757744
+Electricity,Strict,Decoupled-EB,504014,1.1404237902084602
+Electricity,Overall,Decoupled-EB,504015,0.809845861180609
+Electricity,Strict,Decoupled-EB,504015,1.121425696881649
+Electricity,Overall,Decoupled-EB,504016,0.8298681959048819
+Electricity,Strict,Decoupled-EB,504016,1.1682933069555685
+Electricity,Overall,Decoupled-EB,504017,0.8184554571939454
+Electricity,Strict,Decoupled-EB,504017,1.1208877508946955
+Electricity,Overall,Decoupled-EB,504018,0.8091718474313653
+Electricity,Strict,Decoupled-EB,504018,1.1253794753254647
+Electricity,Overall,Decoupled-EB,504019,0.8092676773926968
+Electricity,Strict,Decoupled-EB,504019,1.1044986297958896
+Electricity,Overall,Decoupled-EB,504020,0.798496343721348
+Electricity,Strict,Decoupled-EB,504020,1.117556876339061
+Electricity,Overall,Decoupled-EB,504021,0.852774804479548
+Electricity,Strict,Decoupled-EB,504021,1.203781030168485
+Electricity,Overall,Decoupled-EB,504022,0.7757386092177613
+Electricity,Strict,Decoupled-EB,504022,1.0494200189154923
+Electricity,Overall,Decoupled-EB,504023,0.8115874571836407
+Electricity,Strict,Decoupled-EB,504023,1.1331894085773904
+Electricity,Overall,Decoupled-EB,504024,0.7720262608662354
+Electricity,Strict,Decoupled-EB,504024,1.0861319597703212
+Electricity,Overall,Decoupled-EB,504025,0.8365560161113444
+Electricity,Strict,Decoupled-EB,504025,1.1896678008616484
+Electricity,Overall,Decoupled-EB,504026,0.7993657969243093
+Electricity,Strict,Decoupled-EB,504026,1.0940206910357622
+Electricity,Overall,Decoupled-EB,504027,0.832324023228363
+Electricity,Strict,Decoupled-EB,504027,1.1595845853727158
+Electricity,Overall,Decoupled-EB,504028,0.8206386903242973
+Electricity,Strict,Decoupled-EB,504028,1.134870116260201
+Electricity,Overall,Decoupled-EB,504029,0.8392249766574875
+Electricity,Strict,Decoupled-EB,504029,1.1742221940312294
+Electricity,Overall,Decoupled-EB,504030,0.8058855786473077
+Electricity,Strict,Decoupled-EB,504030,1.1259885777196914
+Electricity,Overall,Decoupled-EB,504031,0.8011282479763283
+Electricity,Strict,Decoupled-EB,504031,1.121130366196639
+Electricity,Overall,Decoupled-EB,504032,0.7747195698988826
+Electricity,Strict,Decoupled-EB,504032,1.06944867324558
+Electricity,Overall,Decoupled-EB,504033,0.8303933003933752
+Electricity,Strict,Decoupled-EB,504033,1.1391612030739264
+Electricity,Overall,Decoupled-EB,504034,0.8069915548339195
+Electricity,Strict,Decoupled-EB,504034,1.1226003431790497
+Electricity,Overall,Decoupled-EB,504035,0.7704823859052721
+Electricity,Strict,Decoupled-EB,504035,1.0637024195788942
+Electricity,Overall,Decoupled-EB,504036,0.8620050880714283
+Electricity,Strict,Decoupled-EB,504036,1.2366630429605472
+Electricity,Overall,Decoupled-EB,504037,0.8251626704486382
+Electricity,Strict,Decoupled-EB,504037,1.1441462797166937
+Electricity,Overall,Decoupled-EB,504038,0.7686337222944383
+Electricity,Strict,Decoupled-EB,504038,1.0359716563371688
+Electricity,Overall,Decoupled-EB,504039,0.7845448209673243
+Electricity,Strict,Decoupled-EB,504039,1.0686963251321895
+Traffic,Overall,Decoupled-EB,614010,0.35151608017194
+Traffic,Strict,Decoupled-EB,614010,0.35573816951859477
+Traffic,Overall,Decoupled-EB,614011,0.3516734011307289
+Traffic,Strict,Decoupled-EB,614011,0.3561686652114748
+Traffic,Overall,Decoupled-EB,614012,0.3515484646546227
+Traffic,Strict,Decoupled-EB,614012,0.3557304288286842
+Traffic,Overall,Decoupled-EB,614013,0.3517961392129283
+Traffic,Strict,Decoupled-EB,614013,0.3561125266843074
+Traffic,Overall,Decoupled-EB,614014,0.35176260428040657
+Traffic,Strict,Decoupled-EB,614014,0.35599750909084693
+Traffic,Overall,Decoupled-EB,614015,0.35144037527241684
+Traffic,Strict,Decoupled-EB,614015,0.355781995830404
+Traffic,Overall,Decoupled-EB,614016,0.3519610843720886
+Traffic,Strict,Decoupled-EB,614016,0.356171967044139
+Traffic,Overall,Decoupled-EB,614017,0.35206298269368597
+Traffic,Strict,Decoupled-EB,614017,0.35643078878422974
+Traffic,Overall,Decoupled-EB,614018,0.3515103750013479
+Traffic,Strict,Decoupled-EB,614018,0.3558408839080459
+Traffic,Overall,Decoupled-EB,614019,0.3517798875707813
+Traffic,Strict,Decoupled-EB,614019,0.3560438905494782
+Traffic,Overall,Decoupled-EB,614020,0.3528212765085352
+Traffic,Strict,Decoupled-EB,614020,0.3573786102448364
+Traffic,Overall,Decoupled-EB,614021,0.351799503003124
+Traffic,Strict,Decoupled-EB,614021,0.3562255802283903
+Traffic,Overall,Decoupled-EB,614022,0.3515975561368155
+Traffic,Strict,Decoupled-EB,614022,0.3558781238649457
+Traffic,Overall,Decoupled-EB,614023,0.3515150070042293
+Traffic,Strict,Decoupled-EB,614023,0.3558468870159252
+Traffic,Overall,Decoupled-EB,614024,0.35148293759332966
+Traffic,Strict,Decoupled-EB,614024,0.3557332567196911
+Traffic,Overall,Decoupled-EB,614025,0.35174963431278794
+Traffic,Strict,Decoupled-EB,614025,0.3559869180744003
+Traffic,Overall,Decoupled-EB,614026,0.3515557604253548
+Traffic,Strict,Decoupled-EB,614026,0.35574459744770315
+Traffic,Overall,Decoupled-EB,614027,0.35148141570754876
+Traffic,Strict,Decoupled-EB,614027,0.3558971892517879
+Traffic,Overall,Decoupled-EB,614028,0.3517890315218618
+Traffic,Strict,Decoupled-EB,614028,0.355981468792436
+Traffic,Overall,Decoupled-EB,614029,0.35217729337562137
+Traffic,Strict,Decoupled-EB,614029,0.3564402688928507
+Traffic,Overall,Decoupled-EB,614030,0.3521176440327694
+Traffic,Strict,Decoupled-EB,614030,0.35627033388107
+Traffic,Overall,Decoupled-EB,614031,0.3514019120498164
+Traffic,Strict,Decoupled-EB,614031,0.3557197760014717
+Traffic,Overall,Decoupled-EB,614032,0.35243924813048877
+Traffic,Strict,Decoupled-EB,614032,0.3569936021597381
+Traffic,Overall,Decoupled-EB,614033,0.35228265289445976
+Traffic,Strict,Decoupled-EB,614033,0.35634878871336645
+Traffic,Overall,Decoupled-EB,614034,0.3517640599405175
+Traffic,Strict,Decoupled-EB,614034,0.35610589604449316
+Traffic,Overall,Decoupled-EB,614035,0.35261885062309184
+Traffic,Strict,Decoupled-EB,614035,0.35683595309462934
+Traffic,Overall,Decoupled-EB,614036,0.3515028427846073
+Traffic,Strict,Decoupled-EB,614036,0.35567083141533323
+Traffic,Overall,Decoupled-EB,614037,0.3515925594068474
+Traffic,Strict,Decoupled-EB,614037,0.3558322335169229
+Traffic,Overall,Decoupled-EB,614038,0.35143663772841616
+Traffic,Strict,Decoupled-EB,614038,0.35580891582319074
+Traffic,Overall,Decoupled-EB,614039,0.35160489146349877
+Traffic,Strict,Decoupled-EB,614039,0.3559437179890692
+Beijing_NO2,Overall,Decoupled-EB,714010,0.3543606157461659
+Beijing_NO2,Strict,Decoupled-EB,714010,0.3662691267760129
+Beijing_NO2,Overall,Decoupled-EB,714011,0.34525437220969085
+Beijing_NO2,Strict,Decoupled-EB,714011,0.3485490500407223
+Beijing_NO2,Overall,Decoupled-EB,714012,0.3783589027224886
+Beijing_NO2,Strict,Decoupled-EB,714012,0.38784828861480575
+Beijing_NO2,Overall,Decoupled-EB,714013,0.34994636667505913
+Beijing_NO2,Strict,Decoupled-EB,714013,0.35413823078840784
+Beijing_NO2,Overall,Decoupled-EB,714014,0.3259923031022099
+Beijing_NO2,Strict,Decoupled-EB,714014,0.35520904908255563
+Beijing_NO2,Overall,Decoupled-EB,714015,0.3378617205566716
+Beijing_NO2,Strict,Decoupled-EB,714015,0.3440414976333651
+Beijing_NO2,Overall,Decoupled-EB,714016,0.34507963741066844
+Beijing_NO2,Strict,Decoupled-EB,714016,0.3754209394094232
+Beijing_NO2,Overall,Decoupled-EB,714017,0.3721218915267814
+Beijing_NO2,Strict,Decoupled-EB,714017,0.40105447733884475
+Beijing_NO2,Overall,Decoupled-EB,714018,0.3429926666556993
+Beijing_NO2,Strict,Decoupled-EB,714018,0.35027075019620096
+Beijing_NO2,Overall,Decoupled-EB,714019,0.3602548817032823
+Beijing_NO2,Strict,Decoupled-EB,714019,0.3645208431221551
+Beijing_NO2,Overall,Decoupled-EB,714020,0.3385428098570359
+Beijing_NO2,Strict,Decoupled-EB,714020,0.36123847475477333
+Beijing_NO2,Overall,Decoupled-EB,714021,0.34879661841424575
+Beijing_NO2,Strict,Decoupled-EB,714021,0.3463497042752501
+Beijing_NO2,Overall,Decoupled-EB,714022,0.34034928735403136
+Beijing_NO2,Strict,Decoupled-EB,714022,0.34407490942886093
+Beijing_NO2,Overall,Decoupled-EB,714023,0.3876679936585648
+Beijing_NO2,Strict,Decoupled-EB,714023,0.42418308118966724
+Beijing_NO2,Overall,Decoupled-EB,714024,0.3656839867171853
+Beijing_NO2,Strict,Decoupled-EB,714024,0.3680345597440017
+Beijing_NO2,Overall,Decoupled-EB,714025,0.34622582209652514
+Beijing_NO2,Strict,Decoupled-EB,714025,0.3477166968144665
+Beijing_NO2,Overall,Decoupled-EB,714026,0.307030016882457
+Beijing_NO2,Strict,Decoupled-EB,714026,0.34482869192018006
+Beijing_NO2,Overall,Decoupled-EB,714027,0.32772791785972843
+Beijing_NO2,Strict,Decoupled-EB,714027,0.3631859977002269
+Beijing_NO2,Overall,Decoupled-EB,714028,0.3614851345993083
+Beijing_NO2,Strict,Decoupled-EB,714028,0.3577671353223443
+Beijing_NO2,Overall,Decoupled-EB,714029,0.35810904567636964
+Beijing_NO2,Strict,Decoupled-EB,714029,0.3520809309561907
+Beijing_NO2,Overall,Decoupled-EB,714030,0.2782210843095896
+Beijing_NO2,Strict,Decoupled-EB,714030,0.34835499700087785
+Beijing_NO2,Overall,Decoupled-EB,714031,0.28514341070523036
+Beijing_NO2,Strict,Decoupled-EB,714031,0.3097890597890414
+Beijing_NO2,Overall,Decoupled-EB,714032,0.3393612399857023
+Beijing_NO2,Strict,Decoupled-EB,714032,0.3906700631884405
+Beijing_NO2,Overall,Decoupled-EB,714033,0.3212655455350221
+Beijing_NO2,Strict,Decoupled-EB,714033,0.3378748873828259
+Beijing_NO2,Overall,Decoupled-EB,714034,0.35372111621072133
+Beijing_NO2,Strict,Decoupled-EB,714034,0.3593900000454369
+Beijing_NO2,Overall,Decoupled-EB,714035,0.3434303238644537
+Beijing_NO2,Strict,Decoupled-EB,714035,0.3420677950964858
+Beijing_NO2,Overall,Decoupled-EB,714036,0.36089449914130445
+Beijing_NO2,Strict,Decoupled-EB,714036,0.3665141852747288
+Beijing_NO2,Overall,Decoupled-EB,714037,0.382581917549399
+Beijing_NO2,Strict,Decoupled-EB,714037,0.385366845946769
+Beijing_NO2,Overall,Decoupled-EB,714038,0.3329327542790519
+Beijing_NO2,Strict,Decoupled-EB,714038,0.33560871252019353
+Beijing_NO2,Overall,Decoupled-EB,714039,0.33592825316992353
+Beijing_NO2,Strict,Decoupled-EB,714039,0.3395462370565736
+Beijing_PM2.5,Overall,Decoupled-EB,714110,0.22910859509481427
+Beijing_PM2.5,Strict,Decoupled-EB,714110,0.23438762259926502
+Beijing_PM2.5,Overall,Decoupled-EB,714111,0.17588858824781936
+Beijing_PM2.5,Strict,Decoupled-EB,714111,0.18223984721041467
+Beijing_PM2.5,Overall,Decoupled-EB,714112,0.2104069887962171
+Beijing_PM2.5,Strict,Decoupled-EB,714112,0.21688402836286919
+Beijing_PM2.5,Overall,Decoupled-EB,714113,0.15465504352981221
+Beijing_PM2.5,Strict,Decoupled-EB,714113,0.1560186993774245
+Beijing_PM2.5,Overall,Decoupled-EB,714114,0.17023599657443608
+Beijing_PM2.5,Strict,Decoupled-EB,714114,0.1725655429257279
+Beijing_PM2.5,Overall,Decoupled-EB,714115,0.13698617593839407
+Beijing_PM2.5,Strict,Decoupled-EB,714115,0.13822082010461031
+Beijing_PM2.5,Overall,Decoupled-EB,714116,0.19027227790123266
+Beijing_PM2.5,Strict,Decoupled-EB,714116,0.1920396588956226
+Beijing_PM2.5,Overall,Decoupled-EB,714117,0.23709220072214737
+Beijing_PM2.5,Strict,Decoupled-EB,714117,0.2454180730566419
+Beijing_PM2.5,Overall,Decoupled-EB,714118,0.16449919660584983
+Beijing_PM2.5,Strict,Decoupled-EB,714118,0.16407480111289782
+Beijing_PM2.5,Overall,Decoupled-EB,714119,0.17699587178270787
+Beijing_PM2.5,Strict,Decoupled-EB,714119,0.18254333013122903
+Beijing_PM2.5,Overall,Decoupled-EB,714120,0.26246410123379554
+Beijing_PM2.5,Strict,Decoupled-EB,714120,0.2668201567845827
+Beijing_PM2.5,Overall,Decoupled-EB,714121,0.17420550812612304
+Beijing_PM2.5,Strict,Decoupled-EB,714121,0.18390090929968106
+Beijing_PM2.5,Overall,Decoupled-EB,714122,0.1748294172305598
+Beijing_PM2.5,Strict,Decoupled-EB,714122,0.17260012310083653
+Beijing_PM2.5,Overall,Decoupled-EB,714123,0.18154558034574272
+Beijing_PM2.5,Strict,Decoupled-EB,714123,0.1845172752436882
+Beijing_PM2.5,Overall,Decoupled-EB,714124,0.21665211965566675
+Beijing_PM2.5,Strict,Decoupled-EB,714124,0.22464132389016406
+Beijing_PM2.5,Overall,Decoupled-EB,714125,0.17481804311261218
+Beijing_PM2.5,Strict,Decoupled-EB,714125,0.1692602119366536
+Beijing_PM2.5,Overall,Decoupled-EB,714126,0.19331719399993724
+Beijing_PM2.5,Strict,Decoupled-EB,714126,0.19796106096564697
+Beijing_PM2.5,Overall,Decoupled-EB,714127,0.15061440929797593
+Beijing_PM2.5,Strict,Decoupled-EB,714127,0.15948971466165882
+Beijing_PM2.5,Overall,Decoupled-EB,714128,0.20548173165024333
+Beijing_PM2.5,Strict,Decoupled-EB,714128,0.206307106663412
+Beijing_PM2.5,Overall,Decoupled-EB,714129,0.20905193612797995
+Beijing_PM2.5,Strict,Decoupled-EB,714129,0.21436949559746815
+Beijing_PM2.5,Overall,Decoupled-EB,714130,0.17136319366296232
+Beijing_PM2.5,Strict,Decoupled-EB,714130,0.1776305045036068
+Beijing_PM2.5,Overall,Decoupled-EB,714131,0.18354428395906194
+Beijing_PM2.5,Strict,Decoupled-EB,714131,0.18221043678236176
+Beijing_PM2.5,Overall,Decoupled-EB,714132,0.1650288924170564
+Beijing_PM2.5,Strict,Decoupled-EB,714132,0.16220188690286913
+Beijing_PM2.5,Overall,Decoupled-EB,714133,0.19976392223237688
+Beijing_PM2.5,Strict,Decoupled-EB,714133,0.19795890492644383
+Beijing_PM2.5,Overall,Decoupled-EB,714134,0.2499714203007432
+Beijing_PM2.5,Strict,Decoupled-EB,714134,0.25769876136455866
+Beijing_PM2.5,Overall,Decoupled-EB,714135,0.16055094584789284
+Beijing_PM2.5,Strict,Decoupled-EB,714135,0.1594081837184446
+Beijing_PM2.5,Overall,Decoupled-EB,714136,0.1863717997694023
+Beijing_PM2.5,Strict,Decoupled-EB,714136,0.19061602947264666
+Beijing_PM2.5,Overall,Decoupled-EB,714137,0.17873079615984436
+Beijing_PM2.5,Strict,Decoupled-EB,714137,0.18063036329833268
+Beijing_PM2.5,Overall,Decoupled-EB,714138,0.2397436647884275
+Beijing_PM2.5,Strict,Decoupled-EB,714138,0.24243246908841024
+Beijing_PM2.5,Overall,Decoupled-EB,714139,0.1992957249502809
+Beijing_PM2.5,Strict,Decoupled-EB,714139,0.19179420609219083
+Electricity,Overall,Thresh-DecEB,504010,0.8492112005890903
+Electricity,Strict,Thresh-DecEB,504010,1.2083306831069192
+Electricity,Overall,Thresh-DecEB,504011,0.77188273189318
+Electricity,Strict,Thresh-DecEB,504011,1.0681238627768554
+Electricity,Overall,Thresh-DecEB,504012,0.7955079478136058
+Electricity,Strict,Thresh-DecEB,504012,1.1141636872131537
+Electricity,Overall,Thresh-DecEB,504013,0.7929211775496174
+Electricity,Strict,Thresh-DecEB,504013,1.1061614414476693
+Electricity,Overall,Thresh-DecEB,504014,0.8136035821254077
+Electricity,Strict,Thresh-DecEB,504014,1.1363570993658259
+Electricity,Overall,Thresh-DecEB,504015,0.8096608330190317
+Electricity,Strict,Thresh-DecEB,504015,1.1211367394209353
+Electricity,Overall,Thresh-DecEB,504016,0.8268583537311547
+Electricity,Strict,Thresh-DecEB,504016,1.1635838793109514
+Electricity,Overall,Thresh-DecEB,504017,0.8198447401354774
+Electricity,Strict,Thresh-DecEB,504017,1.1233855498078529
+Electricity,Overall,Thresh-DecEB,504018,0.803375153180633
+Electricity,Strict,Thresh-DecEB,504018,1.1156648274835612
+Electricity,Overall,Thresh-DecEB,504019,0.8117852801428569
+Electricity,Strict,Thresh-DecEB,504019,1.1083751891491629
+Electricity,Overall,Thresh-DecEB,504020,0.8001642596216317
+Electricity,Strict,Thresh-DecEB,504020,1.119780828873308
+Electricity,Overall,Thresh-DecEB,504021,0.8477430744575265
+Electricity,Strict,Thresh-DecEB,504021,1.1950394651141674
+Electricity,Overall,Thresh-DecEB,504022,0.7759728877688211
+Electricity,Strict,Thresh-DecEB,504022,1.049909239791735
+Electricity,Overall,Thresh-DecEB,504023,0.8145538675297995
+Electricity,Strict,Thresh-DecEB,504023,1.1371211797221459
+Electricity,Overall,Thresh-DecEB,504024,0.775875054434737
+Electricity,Strict,Thresh-DecEB,504024,1.0909964395489649
+Electricity,Overall,Thresh-DecEB,504025,0.8387730141353603
+Electricity,Strict,Thresh-DecEB,504025,1.1928102999600128
+Electricity,Overall,Thresh-DecEB,504026,0.8009386295356923
+Electricity,Strict,Thresh-DecEB,504026,1.096803520124997
+Electricity,Overall,Thresh-DecEB,504027,0.8262411087267159
+Electricity,Strict,Thresh-DecEB,504027,1.149283423096021
+Electricity,Overall,Thresh-DecEB,504028,0.8211728118100422
+Electricity,Strict,Thresh-DecEB,504028,1.1357511353700755
+Electricity,Overall,Thresh-DecEB,504029,0.8409111818429684
+Electricity,Strict,Thresh-DecEB,504029,1.176834191036071
+Electricity,Overall,Thresh-DecEB,504030,0.8084886226586109
+Electricity,Strict,Thresh-DecEB,504030,1.129613160835434
+Electricity,Overall,Thresh-DecEB,504031,0.8024552751157955
+Electricity,Strict,Thresh-DecEB,504031,1.1233703069685625
+Electricity,Overall,Thresh-DecEB,504032,0.7717207429284103
+Electricity,Strict,Thresh-DecEB,504032,1.0648898503567468
+Electricity,Overall,Thresh-DecEB,504033,0.8282270007341224
+Electricity,Strict,Thresh-DecEB,504033,1.1360136733980772
+Electricity,Overall,Thresh-DecEB,504034,0.8083653518318912
+Electricity,Strict,Thresh-DecEB,504034,1.1245676910281959
+Electricity,Overall,Thresh-DecEB,504035,0.7721251999513654
+Electricity,Strict,Thresh-DecEB,504035,1.066335446191644
+Electricity,Overall,Thresh-DecEB,504036,0.8643101295528308
+Electricity,Strict,Thresh-DecEB,504036,1.238986386761944
+Electricity,Overall,Thresh-DecEB,504037,0.826848314895348
+Electricity,Strict,Thresh-DecEB,504037,1.1469869111123738
+Electricity,Overall,Thresh-DecEB,504038,0.7711828804028196
+Electricity,Strict,Thresh-DecEB,504038,1.0400757717542632
+Electricity,Overall,Thresh-DecEB,504039,0.785266588724998
+Electricity,Strict,Thresh-DecEB,504039,1.0696117892565777
+Traffic,Overall,Thresh-DecEB,614010,0.3513729297118441
+Traffic,Strict,Thresh-DecEB,614010,0.35563596450418494
+Traffic,Overall,Thresh-DecEB,614011,0.35155940468051866
+Traffic,Strict,Thresh-DecEB,614011,0.35592893086701793
+Traffic,Overall,Thresh-DecEB,614012,0.3515255977861535
+Traffic,Strict,Thresh-DecEB,614012,0.3557024014905053
+Traffic,Overall,Thresh-DecEB,614013,0.35164504773865496
+Traffic,Strict,Thresh-DecEB,614013,0.35596560461033194
+Traffic,Overall,Thresh-DecEB,614014,0.3515144353174636
+Traffic,Strict,Thresh-DecEB,614014,0.3557418106647493
+Traffic,Overall,Thresh-DecEB,614015,0.3513978495730115
+Traffic,Strict,Thresh-DecEB,614015,0.3556884783942456
+Traffic,Overall,Thresh-DecEB,614016,0.35158543914548457
+Traffic,Strict,Thresh-DecEB,614016,0.3558328808822438
+Traffic,Overall,Thresh-DecEB,614017,0.35159770211842556
+Traffic,Strict,Thresh-DecEB,614017,0.3559190373853493
+Traffic,Overall,Thresh-DecEB,614018,0.35143125871146874
+Traffic,Strict,Thresh-DecEB,614018,0.35577166437628105
+Traffic,Overall,Thresh-DecEB,614019,0.35201494786609994
+Traffic,Strict,Thresh-DecEB,614019,0.35621171925528666
+Traffic,Overall,Thresh-DecEB,614020,0.3521730986229028
+Traffic,Strict,Thresh-DecEB,614020,0.3565541309782609
+Traffic,Overall,Thresh-DecEB,614021,0.35168220125486555
+Traffic,Strict,Thresh-DecEB,614021,0.3560909657286002
+Traffic,Overall,Thresh-DecEB,614022,0.35158960710178105
+Traffic,Strict,Thresh-DecEB,614022,0.3558508118844175
+Traffic,Overall,Thresh-DecEB,614023,0.3515448720500439
+Traffic,Strict,Thresh-DecEB,614023,0.35589724297270503
+Traffic,Overall,Thresh-DecEB,614024,0.35147184338558995
+Traffic,Strict,Thresh-DecEB,614024,0.3557858672337736
+Traffic,Overall,Thresh-DecEB,614025,0.35160614231243925
+Traffic,Strict,Thresh-DecEB,614025,0.355807844886567
+Traffic,Overall,Thresh-DecEB,614026,0.3514624218771828
+Traffic,Strict,Thresh-DecEB,614026,0.3557109947280513
+Traffic,Overall,Thresh-DecEB,614027,0.35146038212291814
+Traffic,Strict,Thresh-DecEB,614027,0.35581933376024294
+Traffic,Overall,Thresh-DecEB,614028,0.35178748768346196
+Traffic,Strict,Thresh-DecEB,614028,0.3560207947258585
+Traffic,Overall,Thresh-DecEB,614029,0.3523385307979718
+Traffic,Strict,Thresh-DecEB,614029,0.3564781378007378
+Traffic,Overall,Thresh-DecEB,614030,0.35186880262981934
+Traffic,Strict,Thresh-DecEB,614030,0.35606117580812
+Traffic,Overall,Thresh-DecEB,614031,0.35157423546558597
+Traffic,Strict,Thresh-DecEB,614031,0.3558119534384859
+Traffic,Overall,Thresh-DecEB,614032,0.35188467859182504
+Traffic,Strict,Thresh-DecEB,614032,0.3563617962946128
+Traffic,Overall,Thresh-DecEB,614033,0.3519616761072699
+Traffic,Strict,Thresh-DecEB,614033,0.35616184437069387
+Traffic,Overall,Thresh-DecEB,614034,0.352236414628177
+Traffic,Strict,Thresh-DecEB,614034,0.3564930319053192
+Traffic,Overall,Thresh-DecEB,614035,0.35203334781858214
+Traffic,Strict,Thresh-DecEB,614035,0.35630040268863233
+Traffic,Overall,Thresh-DecEB,614036,0.35157603295084605
+Traffic,Strict,Thresh-DecEB,614036,0.3557411390417314
+Traffic,Overall,Thresh-DecEB,614037,0.35161046484148245
+Traffic,Strict,Thresh-DecEB,614037,0.35586677172851705
+Traffic,Overall,Thresh-DecEB,614038,0.3516751291329609
+Traffic,Strict,Thresh-DecEB,614038,0.355989979962919
+Traffic,Overall,Thresh-DecEB,614039,0.3516141840736188
+Traffic,Strict,Thresh-DecEB,614039,0.35595087982135376
+Beijing_NO2,Overall,Thresh-DecEB,714010,0.3403538410648209
+Beijing_NO2,Strict,Thresh-DecEB,714010,0.357079421970204
+Beijing_NO2,Overall,Thresh-DecEB,714011,0.339918492233077
+Beijing_NO2,Strict,Thresh-DecEB,714011,0.34212170995666924
+Beijing_NO2,Overall,Thresh-DecEB,714012,0.36648017490825835
+Beijing_NO2,Strict,Thresh-DecEB,714012,0.37206153511571766
+Beijing_NO2,Overall,Thresh-DecEB,714013,0.3438147802917003
+Beijing_NO2,Strict,Thresh-DecEB,714013,0.34494785995981786
+Beijing_NO2,Overall,Thresh-DecEB,714014,0.3016140354986514
+Beijing_NO2,Strict,Thresh-DecEB,714014,0.34547505673881224
+Beijing_NO2,Overall,Thresh-DecEB,714015,0.3161679570818266
+Beijing_NO2,Strict,Thresh-DecEB,714015,0.340535635858821
+Beijing_NO2,Overall,Thresh-DecEB,714016,0.3785430640333004
+Beijing_NO2,Strict,Thresh-DecEB,714016,0.38336002123321217
+Beijing_NO2,Overall,Thresh-DecEB,714017,0.34185592522504044
+Beijing_NO2,Strict,Thresh-DecEB,714017,0.34869649574141376
+Beijing_NO2,Overall,Thresh-DecEB,714018,0.3429525626405331
+Beijing_NO2,Strict,Thresh-DecEB,714018,0.3488338946313445
+Beijing_NO2,Overall,Thresh-DecEB,714019,0.36028828205432006
+Beijing_NO2,Strict,Thresh-DecEB,714019,0.3597871176563663
+Beijing_NO2,Overall,Thresh-DecEB,714020,0.37305544780340305
+Beijing_NO2,Strict,Thresh-DecEB,714020,0.39003405177694117
+Beijing_NO2,Overall,Thresh-DecEB,714021,0.33925314965195635
+Beijing_NO2,Strict,Thresh-DecEB,714021,0.3398293006263559
+Beijing_NO2,Overall,Thresh-DecEB,714022,0.3351009553517439
+Beijing_NO2,Strict,Thresh-DecEB,714022,0.3372132986414173
+Beijing_NO2,Overall,Thresh-DecEB,714023,0.3751595809016891
+Beijing_NO2,Strict,Thresh-DecEB,714023,0.3977930814627278
+Beijing_NO2,Overall,Thresh-DecEB,714024,0.34944555327406013
+Beijing_NO2,Strict,Thresh-DecEB,714024,0.3518583099559412
+Beijing_NO2,Overall,Thresh-DecEB,714025,0.3450029938477379
+Beijing_NO2,Strict,Thresh-DecEB,714025,0.3503487232582583
+Beijing_NO2,Overall,Thresh-DecEB,714026,0.3255838606780108
+Beijing_NO2,Strict,Thresh-DecEB,714026,0.3591636048525043
+Beijing_NO2,Overall,Thresh-DecEB,714027,0.2968029193407909
+Beijing_NO2,Strict,Thresh-DecEB,714027,0.34827338145638576
+Beijing_NO2,Overall,Thresh-DecEB,714028,0.348006102006698
+Beijing_NO2,Strict,Thresh-DecEB,714028,0.34598296361308967
+Beijing_NO2,Overall,Thresh-DecEB,714029,0.34651067328836743
+Beijing_NO2,Strict,Thresh-DecEB,714029,0.34384260404242806
+Beijing_NO2,Overall,Thresh-DecEB,714030,0.3227475317326668
+Beijing_NO2,Strict,Thresh-DecEB,714030,0.3574968476748171
+Beijing_NO2,Overall,Thresh-DecEB,714031,0.2945010363457162
+Beijing_NO2,Strict,Thresh-DecEB,714031,0.32009470073769225
+Beijing_NO2,Overall,Thresh-DecEB,714032,0.3190782389378859
+Beijing_NO2,Strict,Thresh-DecEB,714032,0.36592465795011514
+Beijing_NO2,Overall,Thresh-DecEB,714033,0.3580074351089935
+Beijing_NO2,Strict,Thresh-DecEB,714033,0.359832186750011
+Beijing_NO2,Overall,Thresh-DecEB,714034,0.3118346352616059
+Beijing_NO2,Strict,Thresh-DecEB,714034,0.35320200060479345
+Beijing_NO2,Overall,Thresh-DecEB,714035,0.35320998568400286
+Beijing_NO2,Strict,Thresh-DecEB,714035,0.3503845368592978
+Beijing_NO2,Overall,Thresh-DecEB,714036,0.3476999654922069
+Beijing_NO2,Strict,Thresh-DecEB,714036,0.3518650128976438
+Beijing_NO2,Overall,Thresh-DecEB,714037,0.37215185056055716
+Beijing_NO2,Strict,Thresh-DecEB,714037,0.3737007352798831
+Beijing_NO2,Overall,Thresh-DecEB,714038,0.3240569270723394
+Beijing_NO2,Strict,Thresh-DecEB,714038,0.34620302768733624
+Beijing_NO2,Overall,Thresh-DecEB,714039,0.3149124342314258
+Beijing_NO2,Strict,Thresh-DecEB,714039,0.35748564068761957
+Beijing_PM2.5,Overall,Thresh-DecEB,714110,0.19829189142237824
+Beijing_PM2.5,Strict,Thresh-DecEB,714110,0.2055204941387722
+Beijing_PM2.5,Overall,Thresh-DecEB,714111,0.17899976384736954
+Beijing_PM2.5,Strict,Thresh-DecEB,714111,0.18634209562453993
+Beijing_PM2.5,Overall,Thresh-DecEB,714112,0.21431221022451544
+Beijing_PM2.5,Strict,Thresh-DecEB,714112,0.2190188426713258
+Beijing_PM2.5,Overall,Thresh-DecEB,714113,0.16114479356821715
+Beijing_PM2.5,Strict,Thresh-DecEB,714113,0.16508803218275772
+Beijing_PM2.5,Overall,Thresh-DecEB,714114,0.17400834066621604
+Beijing_PM2.5,Strict,Thresh-DecEB,714114,0.17499167381496578
+Beijing_PM2.5,Overall,Thresh-DecEB,714115,0.16408902488776014
+Beijing_PM2.5,Strict,Thresh-DecEB,714115,0.16965120352125182
+Beijing_PM2.5,Overall,Thresh-DecEB,714116,0.16542512716585606
+Beijing_PM2.5,Strict,Thresh-DecEB,714116,0.16377697787613632
+Beijing_PM2.5,Overall,Thresh-DecEB,714117,0.20169322819517682
+Beijing_PM2.5,Strict,Thresh-DecEB,714117,0.20204663720704755
+Beijing_PM2.5,Overall,Thresh-DecEB,714118,0.1641749556437803
+Beijing_PM2.5,Strict,Thresh-DecEB,714118,0.1646771112284039
+Beijing_PM2.5,Overall,Thresh-DecEB,714119,0.19321047960838034
+Beijing_PM2.5,Strict,Thresh-DecEB,714119,0.19933112182714416
+Beijing_PM2.5,Overall,Thresh-DecEB,714120,0.21263195079495023
+Beijing_PM2.5,Strict,Thresh-DecEB,714120,0.21745322242969037
+Beijing_PM2.5,Overall,Thresh-DecEB,714121,0.1528386241051317
+Beijing_PM2.5,Strict,Thresh-DecEB,714121,0.15573183546998892
+Beijing_PM2.5,Overall,Thresh-DecEB,714122,0.19053932717760932
+Beijing_PM2.5,Strict,Thresh-DecEB,714122,0.1911093987108935
+Beijing_PM2.5,Overall,Thresh-DecEB,714123,0.1728962785227652
+Beijing_PM2.5,Strict,Thresh-DecEB,714123,0.17534418678211358
+Beijing_PM2.5,Overall,Thresh-DecEB,714124,0.20585889812598793
+Beijing_PM2.5,Strict,Thresh-DecEB,714124,0.21294481739503754
+Beijing_PM2.5,Overall,Thresh-DecEB,714125,0.1632680382871444
+Beijing_PM2.5,Strict,Thresh-DecEB,714125,0.15817965063228218
+Beijing_PM2.5,Overall,Thresh-DecEB,714126,0.18151684387231118
+Beijing_PM2.5,Strict,Thresh-DecEB,714126,0.18395023078516784
+Beijing_PM2.5,Overall,Thresh-DecEB,714127,0.17760252795905063
+Beijing_PM2.5,Strict,Thresh-DecEB,714127,0.1827419526304085
+Beijing_PM2.5,Overall,Thresh-DecEB,714128,0.23228125700906105
+Beijing_PM2.5,Strict,Thresh-DecEB,714128,0.23210441406314333
+Beijing_PM2.5,Overall,Thresh-DecEB,714129,0.19880782803846533
+Beijing_PM2.5,Strict,Thresh-DecEB,714129,0.20456758133071
+Beijing_PM2.5,Overall,Thresh-DecEB,714130,0.1624850255538742
+Beijing_PM2.5,Strict,Thresh-DecEB,714130,0.16303467294904844
+Beijing_PM2.5,Overall,Thresh-DecEB,714131,0.20625841947740126
+Beijing_PM2.5,Strict,Thresh-DecEB,714131,0.20855913602190124
+Beijing_PM2.5,Overall,Thresh-DecEB,714132,0.14418623579627446
+Beijing_PM2.5,Strict,Thresh-DecEB,714132,0.14360574808169793
+Beijing_PM2.5,Overall,Thresh-DecEB,714133,0.1609251685479126
+Beijing_PM2.5,Strict,Thresh-DecEB,714133,0.1606726829011828
+Beijing_PM2.5,Overall,Thresh-DecEB,714134,0.23294561320759874
+Beijing_PM2.5,Strict,Thresh-DecEB,714134,0.24030957834133515
+Beijing_PM2.5,Overall,Thresh-DecEB,714135,0.1582245314875043
+Beijing_PM2.5,Strict,Thresh-DecEB,714135,0.15712853843926522
+Beijing_PM2.5,Overall,Thresh-DecEB,714136,0.18188259350784483
+Beijing_PM2.5,Strict,Thresh-DecEB,714136,0.1875564027023383
+Beijing_PM2.5,Overall,Thresh-DecEB,714137,0.17427822672644977
+Beijing_PM2.5,Strict,Thresh-DecEB,714137,0.17628136807604913
+Beijing_PM2.5,Overall,Thresh-DecEB,714138,0.22294508306357014
+Beijing_PM2.5,Strict,Thresh-DecEB,714138,0.22939449951216098
+Beijing_PM2.5,Overall,Thresh-DecEB,714139,0.15792399514916874
+Beijing_PM2.5,Strict,Thresh-DecEB,714139,0.15169464107822367
+Electricity,Overall,One-shot cwNPMLE,504010,0.8804378452745066
+Electricity,Strict,One-shot cwNPMLE,504010,1.2171592451675366
+Electricity,Overall,One-shot cwNPMLE,504011,0.7955482025629942
+Electricity,Strict,One-shot cwNPMLE,504011,1.0687618169146482
+Electricity,Overall,One-shot cwNPMLE,504012,0.8206819847658109
+Electricity,Strict,One-shot cwNPMLE,504012,1.1066430403251417
+Electricity,Overall,One-shot cwNPMLE,504013,0.8311665511627454
+Electricity,Strict,One-shot cwNPMLE,504013,1.1409311774154973
+Electricity,Overall,One-shot cwNPMLE,504014,0.8376653980574272
+Electricity,Strict,One-shot cwNPMLE,504014,1.1401254811478958
+Electricity,Overall,One-shot cwNPMLE,504015,0.8402800909885596
+Electricity,Strict,One-shot cwNPMLE,504015,1.1322177051874411
+Electricity,Overall,One-shot cwNPMLE,504016,0.8608131165306231
+Electricity,Strict,One-shot cwNPMLE,504016,1.1862021627808643
+Electricity,Overall,One-shot cwNPMLE,504017,0.8394812997782445
+Electricity,Strict,One-shot cwNPMLE,504017,1.1305718086816023
+Electricity,Overall,One-shot cwNPMLE,504018,0.8450728077228483
+Electricity,Strict,One-shot cwNPMLE,504018,1.1459345788556632
+Electricity,Overall,One-shot cwNPMLE,504019,0.8560469145157024
+Electricity,Strict,One-shot cwNPMLE,504019,1.1546765845499691
+Electricity,Overall,One-shot cwNPMLE,504020,0.8425399643385563
+Electricity,Strict,One-shot cwNPMLE,504020,1.1412470808237742
+Electricity,Overall,One-shot cwNPMLE,504021,0.8826267729760356
+Electricity,Strict,One-shot cwNPMLE,504021,1.2218371302398543
+Electricity,Overall,One-shot cwNPMLE,504022,0.8070129257959817
+Electricity,Strict,One-shot cwNPMLE,504022,1.0641191739065226
+Electricity,Overall,One-shot cwNPMLE,504023,0.8319244053371594
+Electricity,Strict,One-shot cwNPMLE,504023,1.1425195069886682
+Electricity,Overall,One-shot cwNPMLE,504024,0.7925974601226548
+Electricity,Strict,One-shot cwNPMLE,504024,1.0913167188628172
+Electricity,Overall,One-shot cwNPMLE,504025,0.862193474659305
+Electricity,Strict,One-shot cwNPMLE,504025,1.188838583089597
+Electricity,Overall,One-shot cwNPMLE,504026,0.8205251090541886
+Electricity,Strict,One-shot cwNPMLE,504026,1.0957091875815024
+Electricity,Overall,One-shot cwNPMLE,504027,0.8621214145394249
+Electricity,Strict,One-shot cwNPMLE,504027,1.1685856850459526
+Electricity,Overall,One-shot cwNPMLE,504028,0.8449383604025843
+Electricity,Strict,One-shot cwNPMLE,504028,1.1358836128595087
+Electricity,Overall,One-shot cwNPMLE,504029,0.8627063800684753
+Electricity,Strict,One-shot cwNPMLE,504029,1.1765704722425245
+Electricity,Overall,One-shot cwNPMLE,504030,0.8259286587718673
+Electricity,Strict,One-shot cwNPMLE,504030,1.120717530196145
+Electricity,Overall,One-shot cwNPMLE,504031,0.8229166470745798
+Electricity,Strict,One-shot cwNPMLE,504031,1.1306811773667578
+Electricity,Overall,One-shot cwNPMLE,504032,0.8098637922521881
+Electricity,Strict,One-shot cwNPMLE,504032,1.073828315644741
+Electricity,Overall,One-shot cwNPMLE,504033,0.8488036064629747
+Electricity,Strict,One-shot cwNPMLE,504033,1.138140008062088
+Electricity,Overall,One-shot cwNPMLE,504034,0.8432011631051738
+Electricity,Strict,One-shot cwNPMLE,504034,1.135999790190498
+Electricity,Overall,One-shot cwNPMLE,504035,0.7909374497533244
+Electricity,Strict,One-shot cwNPMLE,504035,1.0684333414543556
+Electricity,Overall,One-shot cwNPMLE,504036,0.8868202026859385
+Electricity,Strict,One-shot cwNPMLE,504036,1.2407594077313813
+Electricity,Overall,One-shot cwNPMLE,504037,0.8507298189152924
+Electricity,Strict,One-shot cwNPMLE,504037,1.1383921067190337
+Electricity,Overall,One-shot cwNPMLE,504038,0.8026207721462472
+Electricity,Strict,One-shot cwNPMLE,504038,1.0317847668984834
+Electricity,Overall,One-shot cwNPMLE,504039,0.8158341195371647
+Electricity,Strict,One-shot cwNPMLE,504039,1.079388099708547
+Traffic,Overall,One-shot cwNPMLE,614010,0.3471256430525305
+Traffic,Strict,One-shot cwNPMLE,614010,0.3549010325221523
+Traffic,Overall,One-shot cwNPMLE,614011,0.3475646383247144
+Traffic,Strict,One-shot cwNPMLE,614011,0.35520758623415427
+Traffic,Overall,One-shot cwNPMLE,614012,0.3474909571386726
+Traffic,Strict,One-shot cwNPMLE,614012,0.3560944669215536
+Traffic,Overall,One-shot cwNPMLE,614013,0.347406060673733
+Traffic,Strict,One-shot cwNPMLE,614013,0.35519541281647943
+Traffic,Overall,One-shot cwNPMLE,614014,0.34787707024625325
+Traffic,Strict,One-shot cwNPMLE,614014,0.35656385244220273
+Traffic,Overall,One-shot cwNPMLE,614015,0.3506554727740518
+Traffic,Strict,One-shot cwNPMLE,614015,0.36497031305162425
+Traffic,Overall,One-shot cwNPMLE,614016,0.34756028633702707
+Traffic,Strict,One-shot cwNPMLE,614016,0.3549825670081957
+Traffic,Overall,One-shot cwNPMLE,614017,0.34793946263664244
+Traffic,Strict,One-shot cwNPMLE,614017,0.3554568016455315
+Traffic,Overall,One-shot cwNPMLE,614018,0.34773739517907454
+Traffic,Strict,One-shot cwNPMLE,614018,0.3561959251735699
+Traffic,Overall,One-shot cwNPMLE,614019,0.34794643119472735
+Traffic,Strict,One-shot cwNPMLE,614019,0.35539360850821083
+Traffic,Overall,One-shot cwNPMLE,614020,0.3516188188280423
+Traffic,Strict,One-shot cwNPMLE,614020,0.3646258567421025
+Traffic,Overall,One-shot cwNPMLE,614021,0.3483251586288446
+Traffic,Strict,One-shot cwNPMLE,614021,0.3568901207946292
+Traffic,Overall,One-shot cwNPMLE,614022,0.34714194618310373
+Traffic,Strict,One-shot cwNPMLE,614022,0.354651090784123
+Traffic,Overall,One-shot cwNPMLE,614023,0.34933437832240516
+Traffic,Strict,One-shot cwNPMLE,614023,0.35987784704078074
+Traffic,Overall,One-shot cwNPMLE,614024,0.34697654812440865
+Traffic,Strict,One-shot cwNPMLE,614024,0.35480660944224435
+Traffic,Overall,One-shot cwNPMLE,614025,0.34722768596854225
+Traffic,Strict,One-shot cwNPMLE,614025,0.3549712208737798
+Traffic,Overall,One-shot cwNPMLE,614026,0.3474783160416257
+Traffic,Strict,One-shot cwNPMLE,614026,0.3559967368933364
+Traffic,Overall,One-shot cwNPMLE,614027,0.3471655912933012
+Traffic,Strict,One-shot cwNPMLE,614027,0.3548283989726793
+Traffic,Overall,One-shot cwNPMLE,614028,0.34777202023819725
+Traffic,Strict,One-shot cwNPMLE,614028,0.355355533163077
+Traffic,Overall,One-shot cwNPMLE,614029,0.34997717952584473
+Traffic,Strict,One-shot cwNPMLE,614029,0.3617110181352175
+Traffic,Overall,One-shot cwNPMLE,614030,0.3477206362470761
+Traffic,Strict,One-shot cwNPMLE,614030,0.35530037858729147
+Traffic,Overall,One-shot cwNPMLE,614031,0.3472701267674944
+Traffic,Strict,One-shot cwNPMLE,614031,0.3551210365781876
+Traffic,Overall,One-shot cwNPMLE,614032,0.34831613796294647
+Traffic,Strict,One-shot cwNPMLE,614032,0.35606849446051403
+Traffic,Overall,One-shot cwNPMLE,614033,0.34799922032672215
+Traffic,Strict,One-shot cwNPMLE,614033,0.3554407073802264
+Traffic,Overall,One-shot cwNPMLE,614034,0.3477510246958265
+Traffic,Strict,One-shot cwNPMLE,614034,0.35551601517293363
+Traffic,Overall,One-shot cwNPMLE,614035,0.3475465424863081
+Traffic,Strict,One-shot cwNPMLE,614035,0.3556105945980972
+Traffic,Overall,One-shot cwNPMLE,614036,0.34872629298169605
+Traffic,Strict,One-shot cwNPMLE,614036,0.35943975694164476
+Traffic,Overall,One-shot cwNPMLE,614037,0.34738061886794386
+Traffic,Strict,One-shot cwNPMLE,614037,0.35513568892676156
+Traffic,Overall,One-shot cwNPMLE,614038,0.34716039277628225
+Traffic,Strict,One-shot cwNPMLE,614038,0.3550089187222412
+Traffic,Overall,One-shot cwNPMLE,614039,0.34718559192693116
+Traffic,Strict,One-shot cwNPMLE,614039,0.3549874389888915
+Beijing_NO2,Overall,One-shot cwNPMLE,714010,0.27509418441215533
+Beijing_NO2,Strict,One-shot cwNPMLE,714010,0.33214428904231397
+Beijing_NO2,Overall,One-shot cwNPMLE,714011,0.3133904810745776
+Beijing_NO2,Strict,One-shot cwNPMLE,714011,0.34697071264123414
+Beijing_NO2,Overall,One-shot cwNPMLE,714012,0.322907029303961
+Beijing_NO2,Strict,One-shot cwNPMLE,714012,0.4000511399342514
+Beijing_NO2,Overall,One-shot cwNPMLE,714013,0.3434203283848509
+Beijing_NO2,Strict,One-shot cwNPMLE,714013,0.35372881447209487
+Beijing_NO2,Overall,One-shot cwNPMLE,714014,0.32728349909918864
+Beijing_NO2,Strict,One-shot cwNPMLE,714014,0.3576806311224712
+Beijing_NO2,Overall,One-shot cwNPMLE,714015,0.3662579320622853
+Beijing_NO2,Strict,One-shot cwNPMLE,714015,0.4675864753345359
+Beijing_NO2,Overall,One-shot cwNPMLE,714016,0.3372130050576511
+Beijing_NO2,Strict,One-shot cwNPMLE,714016,0.3775181607956453
+Beijing_NO2,Overall,One-shot cwNPMLE,714017,0.8006626766010552
+Beijing_NO2,Strict,One-shot cwNPMLE,714017,1.3024227777644157
+Beijing_NO2,Overall,One-shot cwNPMLE,714018,0.34481422053364985
+Beijing_NO2,Strict,One-shot cwNPMLE,714018,0.36914036006371787
+Beijing_NO2,Overall,One-shot cwNPMLE,714019,0.35596006926120705
+Beijing_NO2,Strict,One-shot cwNPMLE,714019,0.3648356614710067
+Beijing_NO2,Overall,One-shot cwNPMLE,714020,0.31859645188272534
+Beijing_NO2,Strict,One-shot cwNPMLE,714020,0.34383322036537134
+Beijing_NO2,Overall,One-shot cwNPMLE,714021,0.33584028102205654
+Beijing_NO2,Strict,One-shot cwNPMLE,714021,0.34212718416881555
+Beijing_NO2,Overall,One-shot cwNPMLE,714022,0.3332930354800208
+Beijing_NO2,Strict,One-shot cwNPMLE,714022,0.34616271403612997
+Beijing_NO2,Overall,One-shot cwNPMLE,714023,0.35278844147817795
+Beijing_NO2,Strict,One-shot cwNPMLE,714023,0.44949180298241975
+Beijing_NO2,Overall,One-shot cwNPMLE,714024,0.35152453842465026
+Beijing_NO2,Strict,One-shot cwNPMLE,714024,0.37597767461924725
+Beijing_NO2,Overall,One-shot cwNPMLE,714025,0.3156599688318313
+Beijing_NO2,Strict,One-shot cwNPMLE,714025,0.3351432154407321
+Beijing_NO2,Overall,One-shot cwNPMLE,714026,0.3089755732947463
+Beijing_NO2,Strict,One-shot cwNPMLE,714026,0.34950199612890576
+Beijing_NO2,Overall,One-shot cwNPMLE,714027,0.37690095689602715
+Beijing_NO2,Strict,One-shot cwNPMLE,714027,0.5787224690649528
+Beijing_NO2,Overall,One-shot cwNPMLE,714028,0.3491508811189349
+Beijing_NO2,Strict,One-shot cwNPMLE,714028,0.3546185469795436
+Beijing_NO2,Overall,One-shot cwNPMLE,714029,0.34842892076485704
+Beijing_NO2,Strict,One-shot cwNPMLE,714029,0.35039738239004253
+Beijing_NO2,Overall,One-shot cwNPMLE,714030,0.32904620280129326
+Beijing_NO2,Strict,One-shot cwNPMLE,714030,0.43240640743130704
+Beijing_NO2,Overall,One-shot cwNPMLE,714031,0.18610954756539905
+Beijing_NO2,Strict,One-shot cwNPMLE,714031,0.23996781749324914
+Beijing_NO2,Overall,One-shot cwNPMLE,714032,0.3075932055405916
+Beijing_NO2,Strict,One-shot cwNPMLE,714032,0.4060031315751908
+Beijing_NO2,Overall,One-shot cwNPMLE,714033,0.2661870170988169
+Beijing_NO2,Strict,One-shot cwNPMLE,714033,0.3056658052295245
+Beijing_NO2,Overall,One-shot cwNPMLE,714034,0.27023322802875677
+Beijing_NO2,Strict,One-shot cwNPMLE,714034,0.35821246417443314
+Beijing_NO2,Overall,One-shot cwNPMLE,714035,0.34103515766574793
+Beijing_NO2,Strict,One-shot cwNPMLE,714035,0.3479121124045103
+Beijing_NO2,Overall,One-shot cwNPMLE,714036,0.3493017182498329
+Beijing_NO2,Strict,One-shot cwNPMLE,714036,0.3676058203182186
+Beijing_NO2,Overall,One-shot cwNPMLE,714037,0.4000818467247768
+Beijing_NO2,Strict,One-shot cwNPMLE,714037,0.4841781225780173
+Beijing_NO2,Overall,One-shot cwNPMLE,714038,0.30742284320865865
+Beijing_NO2,Strict,One-shot cwNPMLE,714038,0.3394965424194061
+Beijing_NO2,Overall,One-shot cwNPMLE,714039,0.3098217468775228
+Beijing_NO2,Strict,One-shot cwNPMLE,714039,0.3636011928777956
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714110,0.6483865992741059
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714110,1.0820743155993815
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714111,0.17529126015337188
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714111,0.18209735257150614
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714112,0.21855979131301156
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714112,0.24359108003722615
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714113,0.15487715168970143
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714113,0.15606963969777848
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714114,0.16934971270114543
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714114,0.1728919706810368
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714115,0.1434325234840438
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714115,0.15895783345647518
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714116,0.1963485528985194
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714116,0.21066355754134436
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714117,0.3772047431292789
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714117,0.5697212350478529
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714118,0.23237370447026015
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714118,0.33136787528165235
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714119,0.2545765906619861
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714119,0.365894738085339
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714120,0.26082440454041933
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714120,0.2666940851499568
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714121,0.23871670745591145
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714121,0.34546867176700186
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714122,0.1918120850134235
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714122,0.18017699717506513
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714123,0.21051642534430584
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714123,0.262841182781452
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714124,0.2458009562207449
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714124,0.23293038722332718
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714125,0.17319097348708407
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714125,0.16853748720825776
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714126,0.2560227031728276
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714126,0.352628191949621
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714127,0.30736444348408404
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714127,0.4866045939759395
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714128,0.6351551400713498
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714128,1.0684025868920728
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714129,0.2086261875824521
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714129,0.21508577491325867
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714130,0.22492263857639525
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714130,0.3141051576554824
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714131,0.18168115201644663
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714131,0.18032087443791492
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714132,0.17746329015760182
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714132,0.2018726812103982
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714133,0.4589044793830171
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714133,0.7412003735355762
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714134,0.24950641300005777
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714134,0.25790508214404595
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714135,0.1591468793248051
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714135,0.15859767911306163
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714136,0.18502463285643672
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714136,0.18928807100434292
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714137,0.17827191661255867
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714137,0.18143153970144762
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714138,0.396376997678075
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714138,0.6026750852343274
+Beijing_PM2.5,Overall,One-shot cwNPMLE,714139,0.1996563797495215
+Beijing_PM2.5,Strict,One-shot cwNPMLE,714139,0.20135934771799105
+Electricity,Overall,One-shot multivariate NPMLE,504010,1.459434585039424
+Electricity,Strict,One-shot multivariate NPMLE,504010,2.3319158242402422
+Electricity,Overall,One-shot multivariate NPMLE,504011,1.2621120328222553
+Electricity,Strict,One-shot multivariate NPMLE,504011,1.97239974502373
+Electricity,Overall,One-shot multivariate NPMLE,504012,1.3090571395324149
+Electricity,Strict,One-shot multivariate NPMLE,504012,2.0622933211310217
+Electricity,Overall,One-shot multivariate NPMLE,504013,1.3962049366171279
+Electricity,Strict,One-shot multivariate NPMLE,504013,2.2246079706382362
+Electricity,Overall,One-shot multivariate NPMLE,504014,1.2551386525463477
+Electricity,Strict,One-shot multivariate NPMLE,504014,1.945413283422208
+Electricity,Overall,One-shot multivariate NPMLE,504015,1.3096379379846346
+Electricity,Strict,One-shot multivariate NPMLE,504015,2.047803123289771
+Electricity,Overall,One-shot multivariate NPMLE,504016,1.3313443896282482
+Electricity,Strict,One-shot multivariate NPMLE,504016,2.119197730561408
+Electricity,Overall,One-shot multivariate NPMLE,504017,1.382276481136097
+Electricity,Strict,One-shot multivariate NPMLE,504017,2.1877125666869177
+Electricity,Overall,One-shot multivariate NPMLE,504018,1.3217534228600598
+Electricity,Strict,One-shot multivariate NPMLE,504018,2.063802887161601
+Electricity,Overall,One-shot multivariate NPMLE,504019,1.3150284347573171
+Electricity,Strict,One-shot multivariate NPMLE,504019,2.045011390296713
+Electricity,Overall,One-shot multivariate NPMLE,504020,1.3784531401198412
+Electricity,Strict,One-shot multivariate NPMLE,504020,2.1899377625574568
+Electricity,Overall,One-shot multivariate NPMLE,504021,1.3823776872089668
+Electricity,Strict,One-shot multivariate NPMLE,504021,2.178943829806336
+Electricity,Overall,One-shot multivariate NPMLE,504022,1.2834892109808445
+Electricity,Strict,One-shot multivariate NPMLE,504022,1.9998716134570642
+Electricity,Overall,One-shot multivariate NPMLE,504023,1.3227053175905024
+Electricity,Strict,One-shot multivariate NPMLE,504023,2.0881098795473423
+Electricity,Overall,One-shot multivariate NPMLE,504024,1.439099287105832
+Electricity,Strict,One-shot multivariate NPMLE,504024,2.3337019231551506
+Electricity,Overall,One-shot multivariate NPMLE,504025,1.336947901099557
+Electricity,Strict,One-shot multivariate NPMLE,504025,2.107636914458265
+Electricity,Overall,One-shot multivariate NPMLE,504026,1.3173174949724435
+Electricity,Strict,One-shot multivariate NPMLE,504026,2.064531966399074
+Electricity,Overall,One-shot multivariate NPMLE,504027,1.4931427739866456
+Electricity,Strict,One-shot multivariate NPMLE,504027,2.3949987968554343
+Electricity,Overall,One-shot multivariate NPMLE,504028,1.3366639277171826
+Electricity,Strict,One-shot multivariate NPMLE,504028,2.0862902251345647
+Electricity,Overall,One-shot multivariate NPMLE,504029,1.3001936295778003
+Electricity,Strict,One-shot multivariate NPMLE,504029,2.0293168406502353
+Electricity,Overall,One-shot multivariate NPMLE,504030,1.2831493087615518
+Electricity,Strict,One-shot multivariate NPMLE,504030,2.027303305794532
+Electricity,Overall,One-shot multivariate NPMLE,504031,1.3525312871854611
+Electricity,Strict,One-shot multivariate NPMLE,504031,2.154644494775634
+Electricity,Overall,One-shot multivariate NPMLE,504032,1.3180617171541886
+Electricity,Strict,One-shot multivariate NPMLE,504032,2.0706462724429207
+Electricity,Overall,One-shot multivariate NPMLE,504033,1.3688406668065882
+Electricity,Strict,One-shot multivariate NPMLE,504033,2.168961786004552
+Electricity,Overall,One-shot multivariate NPMLE,504034,1.3291348026723933
+Electricity,Strict,One-shot multivariate NPMLE,504034,2.0976430834280007
+Electricity,Overall,One-shot multivariate NPMLE,504035,1.2720937773924976
+Electricity,Strict,One-shot multivariate NPMLE,504035,1.9968199802032185
+Electricity,Overall,One-shot multivariate NPMLE,504036,1.355796668960048
+Electricity,Strict,One-shot multivariate NPMLE,504036,2.155057445155557
+Electricity,Overall,One-shot multivariate NPMLE,504037,1.3158110969890795
+Electricity,Strict,One-shot multivariate NPMLE,504037,2.05333182079606
+Electricity,Overall,One-shot multivariate NPMLE,504038,1.3126907051402943
+Electricity,Strict,One-shot multivariate NPMLE,504038,2.0456434466590925
+Electricity,Overall,One-shot multivariate NPMLE,504039,1.2814719914084562
+Electricity,Strict,One-shot multivariate NPMLE,504039,1.9915975117047187
+Traffic,Overall,One-shot multivariate NPMLE,614010,0.7146420349156156
+Traffic,Strict,One-shot multivariate NPMLE,614010,1.1300283053594968
+Traffic,Overall,One-shot multivariate NPMLE,614011,0.6427408414010165
+Traffic,Strict,One-shot multivariate NPMLE,614011,0.9905887627778712
+Traffic,Overall,One-shot multivariate NPMLE,614012,0.729393639741947
+Traffic,Strict,One-shot multivariate NPMLE,614012,1.1550214334415576
+Traffic,Overall,One-shot multivariate NPMLE,614013,0.6848611742253723
+Traffic,Strict,One-shot multivariate NPMLE,614013,1.0727928360384482
+Traffic,Overall,One-shot multivariate NPMLE,614014,0.6706983959640841
+Traffic,Strict,One-shot multivariate NPMLE,614014,1.0449703883399235
+Traffic,Overall,One-shot multivariate NPMLE,614015,0.6907054503865
+Traffic,Strict,One-shot multivariate NPMLE,614015,1.0838936409701156
+Traffic,Overall,One-shot multivariate NPMLE,614016,0.6771629803679788
+Traffic,Strict,One-shot multivariate NPMLE,614016,1.0595705007073597
+Traffic,Overall,One-shot multivariate NPMLE,614017,0.6561909696626765
+Traffic,Strict,One-shot multivariate NPMLE,614017,1.0185849285248754
+Traffic,Overall,One-shot multivariate NPMLE,614018,0.7220994334000029
+Traffic,Strict,One-shot multivariate NPMLE,614018,1.1412154365084444
+Traffic,Overall,One-shot multivariate NPMLE,614019,0.6194598195954452
+Traffic,Strict,One-shot multivariate NPMLE,614019,0.948997329172066
+Traffic,Overall,One-shot multivariate NPMLE,614020,0.6775972817751226
+Traffic,Strict,One-shot multivariate NPMLE,614020,1.0615211381393153
+Traffic,Overall,One-shot multivariate NPMLE,614021,0.7288432839847491
+Traffic,Strict,One-shot multivariate NPMLE,614021,1.158860355060912
+Traffic,Overall,One-shot multivariate NPMLE,614022,0.6874804287207451
+Traffic,Strict,One-shot multivariate NPMLE,614022,1.081336431839938
+Traffic,Overall,One-shot multivariate NPMLE,614023,0.6763714747535456
+Traffic,Strict,One-shot multivariate NPMLE,614023,1.055770252859221
+Traffic,Overall,One-shot multivariate NPMLE,614024,0.6702617612011779
+Traffic,Strict,One-shot multivariate NPMLE,614024,1.0429477863163408
+Traffic,Overall,One-shot multivariate NPMLE,614025,0.6931772330169151
+Traffic,Strict,One-shot multivariate NPMLE,614025,1.0845756012427503
+Traffic,Overall,One-shot multivariate NPMLE,614026,0.6712695095264878
+Traffic,Strict,One-shot multivariate NPMLE,614026,1.0472693485667506
+Traffic,Overall,One-shot multivariate NPMLE,614027,0.7378500683606732
+Traffic,Strict,One-shot multivariate NPMLE,614027,1.1731857627365405
+Traffic,Overall,One-shot multivariate NPMLE,614028,0.6609335023411236
+Traffic,Strict,One-shot multivariate NPMLE,614028,1.0280503360205135
+Traffic,Overall,One-shot multivariate NPMLE,614029,0.7326141206184875
+Traffic,Strict,One-shot multivariate NPMLE,614029,1.165793681800219
+Traffic,Overall,One-shot multivariate NPMLE,614030,0.6797322374688781
+Traffic,Strict,One-shot multivariate NPMLE,614030,1.0576278506963817
+Traffic,Overall,One-shot multivariate NPMLE,614031,0.7083026076367325
+Traffic,Strict,One-shot multivariate NPMLE,614031,1.1182268722860678
+Traffic,Overall,One-shot multivariate NPMLE,614032,0.7425353683758107
+Traffic,Strict,One-shot multivariate NPMLE,614032,1.184621524539006
+Traffic,Overall,One-shot multivariate NPMLE,614033,0.7288577665872544
+Traffic,Strict,One-shot multivariate NPMLE,614033,1.1543050658133807
+Traffic,Overall,One-shot multivariate NPMLE,614034,0.6853748041434797
+Traffic,Strict,One-shot multivariate NPMLE,614034,1.074833469905402
+Traffic,Overall,One-shot multivariate NPMLE,614035,0.6747899081796218
+Traffic,Strict,One-shot multivariate NPMLE,614035,1.0539518295398662
+Traffic,Overall,One-shot multivariate NPMLE,614036,0.6872391918015784
+Traffic,Strict,One-shot multivariate NPMLE,614036,1.0799620513040298
+Traffic,Overall,One-shot multivariate NPMLE,614037,0.6996205398824465
+Traffic,Strict,One-shot multivariate NPMLE,614037,1.0986088905961893
+Traffic,Overall,One-shot multivariate NPMLE,614038,0.687138220509722
+Traffic,Strict,One-shot multivariate NPMLE,614038,1.0779842450954902
+Traffic,Overall,One-shot multivariate NPMLE,614039,0.6579353731665692
+Traffic,Strict,One-shot multivariate NPMLE,614039,1.0206565089694313
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714010,0.8775071509631273
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714010,1.4652572852648416
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714011,1.0575826212619217
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714011,1.7390612704593917
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714012,1.0169403224332343
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714012,1.695374234337745
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714013,1.1517771117164157
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714013,1.945680898792288
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714014,0.9455860497976224
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714014,1.5259651048286464
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714015,0.9034781412708093
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714015,1.4731454650356275
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714016,1.0386616414670493
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714016,1.758822149534745
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714017,1.1991609363294622
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714017,2.042320204169727
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714018,0.9988510399698141
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714018,1.6186767367825883
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714019,1.093540962053175
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714019,1.848931841737213
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714020,1.0466626833531225
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714020,1.716576279419983
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714021,0.7742170221873501
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714021,1.3081836543609526
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714022,0.6405396109827527
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714022,0.9897797557568746
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714023,1.0538881976997339
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714023,1.7113616683231332
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714024,0.8433948345686818
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714024,1.396962688767933
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714025,0.7502192517812881
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714025,1.2441699118035905
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714026,1.0080381908310119
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714026,1.6584642290283118
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714027,0.990528531909155
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714027,1.6271165709705975
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714028,1.111827360509164
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714028,1.8650204303113853
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714029,0.9060541136131708
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714029,1.5183290955575888
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714030,1.218889227009816
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714030,2.0189389941662816
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714031,0.9759249259567355
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714031,1.606583910769561
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714032,0.9929031545999213
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714032,1.6330384399813722
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714033,0.9491589252321935
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714033,1.5949623907581254
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714034,0.910794850168157
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714034,1.5158782374811135
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714035,0.8948974345095903
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714035,1.4818271672843277
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714036,0.833619962591811
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714036,1.378937973298629
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714037,1.0465793453366703
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714037,1.7429407335330975
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714038,0.9555181136275893
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714038,1.5793862175554225
+Beijing_NO2,Overall,One-shot multivariate NPMLE,714039,1.1169294063818287
+Beijing_NO2,Strict,One-shot multivariate NPMLE,714039,1.8807977518191865
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714110,1.1947128849543147
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714110,2.0188749088427236
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714111,0.6166159787313218
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714111,1.0310138376076685
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714112,0.9847198102645569
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714112,1.6501863378519015
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714113,0.7399470100101405
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714113,1.213727656954393
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714114,0.6628138258659863
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714114,1.0587098439913023
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714115,0.888515942685289
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714115,1.4567649165915766
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714116,0.9302506917104386
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714116,1.5641174457425484
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714117,1.3111924485701243
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714117,2.219607327538357
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714118,0.7780501426532627
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714118,1.2931268498227393
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714119,0.9024247046561209
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714119,1.5225432326179633
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714120,1.0868458117334676
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714120,1.8414730340147736
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714121,0.8230329480357254
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714121,1.3755433370378525
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714122,0.7557302249957084
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714122,1.2130079179167697
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714123,1.1161735763911522
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714123,1.8695067497982572
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714124,1.061474606345625
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714124,1.72148136525873
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714125,0.5921202414654367
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714125,0.9220039729311124
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714126,1.0454738161860442
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714126,1.7677427620468598
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714127,1.3935409291706078
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714127,2.359659306303901
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714128,1.3673410412600158
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714128,2.319957476296451
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714129,0.9285423687883151
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714129,1.5594947433543032
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714130,1.2431614175155197
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714130,2.1089744243322732
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714131,0.8817101439534082
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714131,1.477747752064981
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714132,1.1624689790320784
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714132,1.9866920682953593
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714133,1.226837716074685
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714133,2.103299153447554
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714134,0.9397859298481563
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714134,1.535839153605337
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714135,0.8460343475900642
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714135,1.4325491732726021
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714136,0.9346188870302901
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714136,1.5878732316630306
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714137,0.5877692819954606
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714137,0.9742475790191621
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714138,1.1089686924485873
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714138,1.8432121197416522
+Beijing_PM2.5,Overall,One-shot multivariate NPMLE,714139,1.016077057892911
+Beijing_PM2.5,Strict,One-shot multivariate NPMLE,714139,1.7130765041553793
