@@ -1,4 +1,4 @@
-"""Rebuild Figures 2 and 3 and Table S11 from saved result data."""
+"""Rebuild Figures 1–5 and Table S11 from saved result data."""
 
 import argparse
 from collections import defaultdict
@@ -7,6 +7,8 @@ from hashlib import sha256
 from math import fsum, isclose, isfinite
 from pathlib import Path
 
+import plot_mechanism
+import plot_comparisons
 import plot_benchmark
 import plot_site_profiles
 from matplotlib import rc_context
@@ -104,10 +106,12 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     write_rows(output / "table_s11.csv", list(table11[0]), table11)
     with rc_context():
-        plot_benchmark.draw(figure2, output)
+        plot_mechanism.draw(output)
+        plot_comparisons.draw(DATA,output)
+        plot_benchmark.draw(figure2, output, read_rows("canonical_scores.csv"))
     with rc_context():
         plot_site_profiles.draw(gains, profiles, selected, output, DATA)
-    print(f"Rebuilt Figures 2 and 3 and Table S11 in {output}")
+    print(f"Rebuilt Figures 1–5 and Table S11 in {output}")
 
 
 if __name__ == "__main__":

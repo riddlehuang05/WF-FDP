@@ -7,7 +7,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
+from style import style, title, save, BLUE, MID, LIGHT, RUST, OCHRE, GREY, GRID, TIER
 import numpy as np
 
 
@@ -113,7 +113,7 @@ def raincloud(ax, values, y, color, rng, limits):
                        min(limits[1], display.max() + 3 * bandwidth), 300)
     density = np.exp(-0.5 * ((grid[:, None] - display) / bandwidth) ** 2).mean(axis=1)
     ax.fill_between(grid, y + 0.10, y + 0.10 + 0.36 * density / density.max(),
-                    color=color, alpha=0.18, linewidth=0, zorder=2)
+                    color=color, alpha=0.25, linewidth=0, zorder=2)
     ax.plot(grid, y + 0.10 + 0.36 * density / density.max(),
             color=color, linewidth=0.75, alpha=0.88, zorder=3)
     ax.scatter(display, y + rng.uniform(-0.28, -0.075, size=len(display)),
@@ -124,117 +124,58 @@ def raincloud(ax, values, y, color, rng, limits):
 
 
 def draw(data, profiles, selected, output, root):
-    plt.rcParams.update({
-        "font.family": "DejaVu Sans",
-        "font.size": 7.6,
-        "text.color": INK,
-        "axes.labelcolor": INK,
-        "axes.edgecolor": AXIS,
-        "axes.linewidth": 0.55,
-        "xtick.color": INK,
-        "ytick.color": INK,
-        "pdf.fonttype": 42,
-        "path.simplify": False,
-    })
-    fig, axes = plt.subplots(
-        2, 2, figsize=tuple(mm / 25.4 for mm in SIZE_MM), facecolor="white",
-        gridspec_kw={"width_ratios": (1.11, 1.0)},
-    )
-    fig.subplots_adjust(left=0.147, right=0.967, bottom=0.13, top=0.788, wspace=0.34, hspace=0.53)
-    left_edge = 0.040
-    right_edge = axes[0, 1].get_position().x0
-    for x, letter, title in (
-        (left_edge, "a", "Site gain distributions"),
-        (right_edge, "b", "Daily holdout profiles"),
-    ):
-        fig.text(x, 0.953, f"({letter}) {title}", weight="bold", size=10.0)
-    fig.text(left_edge + 0.030, 0.906, "Positive favors two-stage", color=INK, size=7.6)
-    handles = [
-        Line2D([0], [0], color=color, linestyle=style, linewidth=1.4, label=label)
-        for color, style, label in (
-            (HOLDOUT, "-", "Holdout mean"), (TEAL, "-", "Two-stage"), (ORANGE, "--", "One-shot")
-        )
-    ]
-    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(0.975, 0.930),
-               borderaxespad=0, handlelength=1.35, handletextpad=0.38,
-               columnspacing=0.65, frameon=False, ncol=3, fontsize=7.2)
-
-    rng = np.random.default_rng(162)
-    for (network, settings), (left, right) in zip(NETWORKS.items(), axes, strict=True):
-        limit = transform(settings["limits"])
-        ticks = transform(settings["ticks"])
-        labels = [number(tick) for tick in settings["ticks"]]
-        subtitle_y = left.get_position().y1 + 0.024
-        fig.text(left_edge, subtitle_y, network, fontsize=9.5, weight="bold")
-        fig.text(left.get_position().x0 + (0.045 if network == "Electricity" else 0),
-                 subtitle_y, f"{sum(settings['counts'])} sites", fontsize=7.5)
-        fig.text(right_edge, subtitle_y, f"Strict tier · site {selected[network]['site']}",
-                 fontsize=8, weight="medium")
-        left.axvline(0, color=ZERO, linewidth=0.85, zorder=1)
-
-        for y, (_, epsilon) in zip((2, 1, 0), TIERS, strict=True):
-            raincloud(left, data[(network, epsilon)], y, TEAL, rng, limit)
-
-        for key, color, style in (
-            ("one_shot", ORANGE, "--"), ("two_stage", TEAL, "-"), ("holdout", HOLDOUT, "-")
-        ):
-            right.plot(np.arange(24), profiles[network][key], color=color, linestyle=style,
-                       linewidth=1.3, marker="o" if key == "holdout" else None, markersize=1.6)
-
-        left.set(xlim=limit, ylim=(-0.46, 2.54), xticks=ticks, xticklabels=labels,
-                 yticks=(2.04, 1.04, 0.04), yticklabels=[tier[0] for tier in TIERS])
-        right.set(xlim=(-0.2, 23.2), ylim=settings["curve_limits"],
-                  xticks=(0, 6, 12, 18, 23), xticklabels=("00", "06", "12", "18", "23"),
-                  yticks=settings["curve_ticks"])
-        for ax in (left, right):
-            ax.spines[["top", "right"]].set_visible(False)
-            ax.tick_params(length=2.7, width=0.55, pad=2.6)
-        left.spines["left"].set_visible(False)
-        left.tick_params(axis="y", length=0, pad=6)
-
-    axes[1, 0].set_xlabel("Paired RMSE reduction (asinh scale)", labelpad=4)
-    axes[1, 1].set_xlabel("Hour of day", labelpad=4)
-    fig.text(0.564, 0.46, "Curve value (processed scale)", rotation=90,
-             ha="center", va="center", size=7.7)
-    # Preserve the heights of the original panels when adding the spectrum.
-    fraction = 119 / SIZE_MM[1]
-    def lift(y):
-        return 1 - fraction * (1 - y)
-    for ax in axes.flat:
-        box = ax.get_position()
-        ax.set_position([box.x0, lift(box.y0), box.width, box.height * fraction])
-    for label in fig.texts:
-        x, y = label.get_position()
-        label.set_position((x, lift(y)))
-    fig.legends[0].set_bbox_to_anchor((0.975, lift(0.930)))
-    with (root / "mode_privacy_shares.csv").open(newline="") as stream:
-        shares = {(r["network"], float(r["epsilon"]), int(r["mode"])): float(r["final_cap_share"])
-                  for r in csv.DictReader(stream)}
-    if len(shares) != 72:
-        raise ValueError("Expected two networks, three tiers and twelve modes.")
-    fig.text(.04, .238, "(c) Share of final privacy budget by spectral mode", size=9.2, weight="bold")
-    from matplotlib.colors import LinearSegmentedColormap, PowerNorm
-    cmap = LinearSegmentedColormap.from_list("share", ["#F5F7F7", "#9CBFC5", TEAL])
-    norm = PowerNorm(.5, vmin=0, vmax=1)
-    for x, network in zip((.15, .61), NETWORKS, strict=True):
-        a = fig.add_axes([x, .099, .35, .095])
-        matrix = np.array([[shares[network,e,j] for j in range(1,13)] for _,e in TIERS])
-        np.testing.assert_allclose(matrix.sum(axis=1), 1, atol=1e-8)
-        mesh = a.pcolormesh(np.arange(13), np.arange(4), matrix, cmap=cmap, norm=norm,
-                            edgecolors="white", linewidth=.45)
-        a.set_ylim(3,0)
-        a.set_title(network, loc="left", size=7.5, pad=2)
-        a.set_yticks([.5,1.5,2.5], [name for name,_ in TIERS])
-        a.set_xticks([.5,3.5,7.5,11.5], ["1","4","8","12"])
-        a.tick_params(length=0, pad=2, labelsize=6.7)
-        for spine in a.spines.values():
-            spine.set_visible(False)
-    cb = fig.colorbar(mesh, cax=fig.add_axes([.37,.033,.30,.011]), orientation="horizontal")
-    cb.solids.set_rasterized(False)
-    cb.set_ticks([0,.25,1],labels=["0%", "25%", "100%"])
-    cb.ax.tick_params(length=2, labelsize=6.5, pad=1)
-    cb.outline.set_visible(False)
-    fig.savefig(output / f"{STEM}.pdf",
-                metadata={"Title": "Paired site gains and daily profiles", "CreationDate": None})
-    fig.savefig(output / f"{STEM}.png", dpi=PNG_DPI)
-    plt.close(fig)
+    style()
+    f=plt.figure(figsize=(7.1,5.57))
+    rng=np.random.default_rng(114)
+    with (root / 'mode_privacy_shares.csv').open(newline='') as file:
+        shares={(row['network'],float(row['epsilon']),int(row['mode'])):float(row['final_cap_share']) for row in csv.DictReader(file)}
+    for k,(network,cfg) in enumerate(NETWORKS.items()):
+        x=.105+.482*k
+        f.text(x,.96,network+'   ·   '+str(sum(cfg['counts']))+' sites',weight='bold',fontsize=10.1)
+        a=f.add_axes([x,.682,.372,.215])
+        title(a,'(a)  Site gains' if k==0 else 'Site gains',1.045)
+        lim=transform(cfg['limits'])
+        a.set_xlim(*lim)
+        a.set_ylim(-.39,2.58)
+        a.axvline(0,color=GREY,ls='--',lw=.8)
+        for h,(label,eps) in enumerate(TIERS):
+            v=data[network,eps]
+            raincloud(a,v,2-h,TIER[h],rng,lim)
+        a.set_yticks([2,1,0],[t[0] for t in TIERS])
+        a.set_xticks(transform(cfg['ticks']),[number(x) for x in cfg['ticks']])
+        a.spines['left'].set_visible(False)
+        a.tick_params(axis='y',length=0)
+        a.set_xlabel('One-shot RMSE − two-stage RMSE')
+        b=f.add_axes([x,.378,.372,.186])
+        title(b,'(b)  Strict site '+str(selected[network]['site']) if k==0 else 'Strict site '+str(selected[network]['site']),1.045)
+        vals=profiles[network]
+        b.grid(axis='y',color=GRID,lw=.42)
+        b.fill_between(range(24),vals['holdout'],vals['one_shot'],color=OCHRE,alpha=.16,lw=0)
+        for label,key,co,ls in [('Holdout','holdout',INK,'-'),('Two-stage','two_stage',MID,'--'),('One-shot','one_shot',RUST,':')]:
+            b.plot(range(24),vals[key],ls=ls,lw=1.55,c=co,label=label)
+        b.set(xlim=(0,23),xticks=[0,6,12,18,23],yticks=cfg['curve_ticks'],ylim=cfg['curve_limits'],xlabel='Hour')
+        if not k:b.set_ylabel('Curve value')
+        if k:b.legend(loc='lower center',bbox_to_anchor=(.5,.005),ncol=3,handlelength=1.15,
+                      columnspacing=.82,handletextpad=.35,borderaxespad=0,fontsize=6.6)
+        c=f.add_axes([x,.092,.372,.163])
+        title(c,'(c)  Final budget by mode' if k==0 else 'Final budget by mode',1.06)
+        sh=np.array([[shares[network,eps,j] for j in range(1,13)] for _,eps in TIERS])
+        assert np.allclose(sh.sum(1),1)
+        colors=[BLUE,MID,'#77ABB9','#ACCDD3','#F1CC9E','#DE9C65','#C57547','#AC532B','#8D4730','#6F4037','#604646','#473238']
+        left=np.zeros(3)
+        for j in range(12):
+            c.barh([2,1,0],sh[:,j],left=left,height=.65,color=colors[j],edgecolor='white',lw=.35)
+            left+=sh[:,j]
+        for h,l in enumerate(sh[:,0]):
+            c.text(l/2,2-h,f'{l:.1%}',ha='center',va='center',fontsize=7.2,color='white',weight='bold')
+        c.set_yticks([2,1,0],[t[0] for t in TIERS])
+        c.set_xticks([0,.25,.5,.75,1],['0','25','50','75','100%'])
+        c.set_xlim(0,1)
+        c.spines['left'].set_visible(False)
+        c.tick_params(axis='y',length=0)
+    f.text(.19,.016,'Mode',weight='bold',fontsize=7.5)
+    for j,hue in enumerate(colors):
+        x=.279+.049*j
+        f.add_artist(plt.Rectangle((x,.015),.016,.018,transform=f.transFigure,color=hue,lw=0))
+        f.text(x+.019,.016,str(j+1),size=7.2)
+    save(f,output,STEM)

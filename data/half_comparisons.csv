@@ -1,0 +1,25 @@
+network,tier,window,fit,change,lower,upper
+Electricity,Overall,Canonical,Cross-half,-0.0005,-0.0039,0.003
+Electricity,Overall,Canonical,Paired-half REML,-0.0028,-0.0056,0.0001
+Electricity,Strict,Canonical,Cross-half,0.0004,-0.0055,0.0062
+Electricity,Strict,Canonical,Paired-half REML,-0.0033,-0.0083,0.0018
+Traffic,Overall,Canonical,Cross-half,-0.028,-0.0307,-0.0253
+Traffic,Overall,Canonical,Paired-half REML,-0.03235,-0.03347,-0.03123
+Traffic,Strict,Canonical,Cross-half,-0.0027,-0.0036,-0.0017
+Traffic,Strict,Canonical,Paired-half REML,-0.0058,-0.0067,-0.0048
+NO2,Overall,Canonical,Cross-half,0.0256,0.0065,0.0448
+NO2,Overall,Canonical,Paired-half REML,-0.0006,-0.0058,0.0046
+NO2,Strict,Canonical,Cross-half,0.1113,0.0785,0.144
+NO2,Strict,Canonical,Paired-half REML,0.01473,0.00231,0.02715
+PM2.5,Overall,Canonical,Cross-half,0.0696,0.0426,0.0966
+PM2.5,Overall,Canonical,Paired-half REML,0.0017,-0.0074,0.0107
+PM2.5,Strict,Canonical,Cross-half,0.1723,0.1148,0.2298
+PM2.5,Strict,Canonical,Paired-half REML,0.012,-0.0105,0.0343
+Traffic,Overall,Early,Cross-half,-0.01295,-0.01631,-0.00959
+Traffic,Overall,Early,Paired-half REML,-0.02022,-0.02174,-0.01869
+Traffic,Strict,Early,Cross-half,+0.00612,+0.00397,+0.00827
+Traffic,Strict,Early,Paired-half REML,-0.00186,-0.00260,-0.00111
+Traffic,Overall,Late,Cross-half,-0.01366,-0.01667,-0.01065
+Traffic,Overall,Late,Paired-half REML,-0.01952,-0.02088,-0.01816
+Traffic,Strict,Late,Cross-half,+0.00472,+0.00288,+0.00657
+Traffic,Strict,Late,Paired-half REML,-0.00187,-0.00267,-0.00107
